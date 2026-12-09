@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* Professor Pappy brand colors, available as Tailwind utilities (bg-pappy, text-ink, ...) */
+@theme {
+  --color-cream: #fff8ec;
+  --color-pappy: #f28c28;
+  --color-pappy-dark: #c96a12;
+  --color-sky: #3aa7e0;
+  --color-grass: #5bb85d;
+  --color-berry: #e2557b;
+  --color-sun: #f2b233;
+  --color-ink: #2e2a26;
+  --color-ink-soft: #6b6159;
+  --font-sans: ui-rounded, "SF Pro Rounded", "Nunito", "Roboto", system-ui, sans-serif;
+}
+
+/*
+  Age bands. The app sets data-band on <html>; components use these
+  variables (e.g. min-h-[var(--tap)]) so one set of components fits every age.
+*/
+:root,
+[data-band="explorer"] {
+  --tap: 56px;        /* smallest touch target */
+  --text-body: 1.25rem;
+  --text-title: 2.25rem;
+  --radius: 1.25rem;
+  --gap: 1rem;
+}
+[data-band="seedling"] {
+  --tap: 96px;
+  --text-body: 1.75rem;
+  --text-title: 3rem;
+  --radius: 2rem;
+  --gap: 1.5rem;
+}
+[data-band="sprout"] {
+  --tap: 72px;
+  --text-body: 1.5rem;
+  --text-title: 2.75rem;
+  --radius: 1.5rem;
+  --gap: 1.25rem;
+}
+[data-band="adventurer"] {
+  --tap: 48px;
+  --text-body: 1.125rem;
+  --text-title: 2rem;
+  --radius: 1rem;
+  --gap: 0.875rem;
+}
+[data-band="scholar"] {
+  --tap: 44px;
+  --text-body: 1rem;
+  --text-title: 1.75rem;
+  --radius: 0.75rem;
+  --gap: 0.75rem;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+/* Calm motion: budget tablets + little ones. Respect reduced-motion too. */
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.animate-bob { animation: bob 3s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-bob { animation: none; }
+}

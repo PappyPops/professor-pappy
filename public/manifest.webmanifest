@@ -1,0 +1,13 @@
+{
+  "name": "Professor Pappy",
+  "short_name": "Pappy",
+  "description": "Learning adventures with Professor Pappy",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#FFF8EC",
+  "theme_color": "#F28C28",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,23 @@
+# Professor Pappy — notes for Claude
+
+Homeschool web app Pappy (Corey) is building for his granddaughters. Plan doc:
+https://claude.ai/artifact/R8YZ2xCReguEgGBeLh6rNU
+
+## Stack
+- React 19 + Vite + Tailwind v4 (`src/`), Cloudflare Pages Functions (`functions/`), Cloudflare D1 (binding `DB`).
+- `wrangler.toml` holds the D1 binding; Pages reads it on each GitHub build.
+- D1 database `professor-pappy`, id `2266c825-d507-47fc-a2de-dbee401597d1`. Schema in `migrations/`.
+
+## Hard rules
+- Keep it free: NO Claude API key and no paid services in V1. Lessons are pre-written JSON in `library/`.
+- Never touch Pappy's Supabase projects (Betting Desk, Dealership Protection Choice Menu).
+- Target device: COLORROOM C30 kids tablet (Android 15, 10.1" 1280x800, budget Unisoc T606), Chrome,
+  landscape first. Keep bundles small, animations calm, no heavy libraries.
+- Age bands drive both content and UI via `data-band` on `<html>` and CSS variables in `src/index.css`.
+- "Ask Professor Pappy": one request per child per day (enforced by UNIQUE(child_id, asked_on) in request_log),
+  answered next day. Approved message: "What a great question! You can ask me one question each day. I'm going
+  to research this and get back to you tomorrow. Thank you for being so curious!"
+- Public endpoints never return children's names or data without the tablet cookie or dashboard PIN.
+
+## Commands
+- `npm run dev` · `npm run build` · `npm run typecheck`
