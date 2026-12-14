@@ -1,12 +1,22 @@
-# Cloudflare Pages configuration for Professor Pappy.
-# Pages reads this file when it builds from GitHub, so the D1 binding below
-# is set up automatically — no dashboard step needed for the database.
+# Cloudflare Worker configuration for Professor Pappy.
+# Cloudflare's Git integration runs `npm run build`, then `npx wrangler deploy`,
+# which uploads ./dist as static files and worker/index.ts as the API.
 name = "professor-pappy"
-pages_build_output_dir = "./dist"
+main = "./worker/index.ts"
 compatibility_date = "2026-12-01"
+upload_source_maps = true
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
 
 [[d1_databases]]
 binding = "DB"
 database_name = "professor-pappy"
 database_id = "2266c825-d507-47fc-a2de-dbee401597d1"
 migrations_dir = "migrations"
+
+[observability]
+enabled = true

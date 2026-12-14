@@ -4,8 +4,8 @@ Homeschool web app Pappy (Corey) is building for his granddaughters. Plan doc:
 https://claude.ai/artifact/R8YZ2xCReguEgGBeLh6rNU
 
 ## Stack
-- React 19 + Vite + Tailwind v4 (`src/`), Cloudflare Pages Functions (`functions/`), Cloudflare D1 (binding `DB`).
-- `wrangler.toml` holds the D1 binding; Pages reads it on each GitHub build.
+- React 19 + Vite + Tailwind v4 (`src/`), a Cloudflare Worker (`worker/index.ts`, serves `/api/*`; static files from `dist/`), Cloudflare D1 (binding `DB`).
+- `wrangler.toml` holds the D1 binding; Cloudflare Workers Builds runs `npm run build` then `npx wrangler deploy` on each push.
 - D1 database `professor-pappy`, id `2266c825-d507-47fc-a2de-dbee401597d1`. Schema in `migrations/`.
 
 ## Hard rules
