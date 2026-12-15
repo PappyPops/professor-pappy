@@ -16,10 +16,12 @@ binding = "ASSETS"
 not_found_handling = "single-page-application"
 run_worker_first = ["/api/*"]
 
+# No database_id on purpose: Cloudflare creates the "professor-pappy" D1
+# database in Pappy's account on the first deploy and keeps it linked.
+# The Worker creates its own tables on first request (worker/schema.ts).
 [[d1_databases]]
 binding = "DB"
 database_name = "professor-pappy"
-database_id = "2266c825-d507-47fc-a2de-dbee401597d1"
 migrations_dir = "migrations"
 
 [observability]

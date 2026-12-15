@@ -6,7 +6,8 @@ https://claude.ai/artifact/R8YZ2xCReguEgGBeLh6rNU
 ## Stack
 - React 19 + Vite + Tailwind v4 (`src/`), a Cloudflare Worker (`worker/index.ts`, serves `/api/*`; static files from `dist/`), Cloudflare D1 (binding `DB`).
 - `wrangler.toml` holds the D1 binding; Cloudflare Workers Builds runs `npm run build` then `npx wrangler deploy` on each push.
-- D1 database `professor-pappy`, id `2266c825-d507-47fc-a2de-dbee401597d1`. Schema in `migrations/`.
+- D1 database `professor-pappy` lives in Pappy's Cloudflare account (id dda044fd10595b83e15b396de1c0322e), auto-provisioned on deploy (no database_id in wrangler.toml). The Worker creates its tables and seeds the girls on first request (`worker/schema.ts`); keep it in step with `migrations/`.
+- NOTE: the Cloudflare MCP connector in Claude is linked to a DIFFERENT account, so it cannot see this Worker or its database.
 
 ## Hard rules
 - Keep it free: NO Claude API key and no paid services in V1. Lessons are pre-written JSON in `library/`.
