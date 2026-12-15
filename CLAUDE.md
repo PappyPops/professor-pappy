@@ -6,8 +6,11 @@ https://claude.ai/artifact/R8YZ2xCReguEgGBeLh6rNU
 ## Stack
 - React 19 + Vite + Tailwind v4 (`src/`), a Cloudflare Worker (`worker/index.ts`, serves `/api/*`; static files from `dist/`), Cloudflare D1 (binding `DB`).
 - `wrangler.toml` holds the D1 binding; Cloudflare Workers Builds runs `npm run build` then `npx wrangler deploy` on each push.
-- D1 database `professor-pappy` lives in Pappy's Cloudflare account (id dda044fd10595b83e15b396de1c0322e), auto-provisioned on deploy (no database_id in wrangler.toml). The Worker creates its tables and seeds the girls on first request (`worker/schema.ts`); keep it in step with `migrations/`.
-- NOTE: the Cloudflare MCP connector in Claude is linked to a DIFFERENT account, so it cannot see this Worker or its database.
+- D1 database `professor-pappy`, id `b6d100c5-6292-4e95-830f-977b9fc1f8b0`, in Pappy's Cloudflare account "Dealershiptoolbox"
+  (account id dda044fd10595b83e15b396de1c0322e). Auto-provisioned on deploy (no database_id in wrangler.toml).
+  The Worker creates its tables and seeds the girls on first request (`worker/schema.ts`); keep it in step with `migrations/`.
+- Claude has two Cloudflare connectors: use the one labeled "Dealershiptoolbox" (tool prefix `Cloudflare_Developer_Platform_d715360c`).
+  The other one is a different account (escrow-extract) holding an unused stray D1 "professor-pappy" (2266c825-...).
 
 ## Hard rules
 - Keep it free: NO Claude API key and no paid services in V1. Lessons are pre-written JSON in `library/`.
