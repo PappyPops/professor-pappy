@@ -6,6 +6,10 @@ main = "./worker/index.ts"
 compatibility_date = "2026-12-01"
 upload_source_maps = true
 
+# Serve the live site at professor-pappy.<account>.workers.dev (not just previews).
+workers_dev = true
+preview_urls = true
+
 [assets]
 directory = "./dist"
 binding = "ASSETS"
