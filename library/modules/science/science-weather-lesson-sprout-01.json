@@ -1,0 +1,149 @@
+{
+ "schemaVersion": 1,
+ "id": "science-weather-lesson-sprout-01",
+ "format": "lesson",
+ "title": "What's the Weather?",
+ "subject": "science",
+ "topic": "weather",
+ "band": "sprout",
+ "emoji": "🌦️",
+ "pappySays": "Let's look out the window! Weather is what the sky and air are doing outside.",
+ "concepts": [
+  {
+   "key": "science.weather.types",
+   "summary": "Names sunny, rainy, snowy and windy weather"
+  },
+  {
+   "key": "science.weather.dress",
+   "summary": "Picks clothes that fit the weather"
+  },
+  {
+   "key": "science.weather.rain-cycle",
+   "summary": "Rain falls from clouds"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Sunny",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "☀️",
+      "caption": "Sunny days are bright and warm."
+     },
+     {
+      "kind": "text",
+      "text": "Wear a hat and sunscreen!"
+     }
+    ]
+   },
+   {
+    "heading": "Rainy",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌧️",
+      "caption": "Rain falls from the clouds."
+     },
+     {
+      "kind": "text",
+      "text": "Grab an umbrella and splash in puddles!"
+     }
+    ]
+   },
+   {
+    "heading": "Snowy",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "❄️",
+      "caption": "When it's very cold, it can snow."
+     },
+     {
+      "kind": "funFact",
+      "text": "Every snowflake has six sides!"
+     }
+    ]
+   },
+   {
+    "heading": "Windy",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌬️",
+      "caption": "Wind is moving air. You can't see it, but you can feel it!"
+     },
+     {
+      "kind": "text",
+      "text": "Windy days are great for flying a kite! 🪁"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "It's raining! What should you take?",
+       "choices": [
+        {
+         "emoji": "🕶️",
+         "label": "Sunglasses"
+        },
+        {
+         "emoji": "☂️",
+         "label": "Umbrella"
+        },
+        {
+         "emoji": "🩱",
+         "label": "Swimsuit"
+        }
+       ],
+       "answer": 1,
+       "explain": "An umbrella keeps you dry in the rain!",
+       "conceptKey": "science.weather.dress"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Where does rain come from?",
+       "choices": [
+        {
+         "emoji": "☁️",
+         "label": "Clouds"
+        },
+        {
+         "emoji": "🌳",
+         "label": "Trees"
+        },
+        {
+         "emoji": "🌙",
+         "label": "The moon"
+        }
+       ],
+       "answer": 0,
+       "explain": "Rain falls from clouds!",
+       "conceptKey": "science.weather.rain-cycle"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Look outside. Is it sunny, rainy, snowy, or windy today?"
+     }
+    ]
+   }
+  ]
+ }
+}

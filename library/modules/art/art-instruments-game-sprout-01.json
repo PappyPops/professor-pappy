@@ -1,0 +1,89 @@
+{
+ "schemaVersion": 1,
+ "id": "art-instruments-game-sprout-01",
+ "format": "game",
+ "title": "How Do You Play It?",
+ "subject": "art",
+ "topic": "musical-instruments",
+ "band": "sprout",
+ "emoji": "🎺",
+ "pappySays": "Some instruments you hit or shake, some you blow into, and some have strings. Let's sort the band!",
+ "concepts": [
+  {
+   "key": "art.music.percussion",
+   "summary": "Drums and maracas are hit or shaken"
+  },
+  {
+   "key": "art.music.wind",
+   "summary": "Trumpets, flutes and saxophones are played by blowing"
+  },
+  {
+   "key": "art.music.strings",
+   "summary": "Guitars and violins have strings"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "sort",
+   "prompt": "How do you play it?",
+   "buckets": [
+    {
+     "label": "Hit or shake",
+     "emoji": "🥁"
+    },
+    {
+     "label": "Blow",
+     "emoji": "💨"
+    },
+    {
+     "label": "Strings",
+     "emoji": "🎻"
+    }
+   ],
+   "items": [
+    {
+     "label": "Drum",
+     "emoji": "🥁",
+     "bucket": 0,
+     "conceptKey": "art.music.percussion"
+    },
+    {
+     "label": "Trumpet",
+     "emoji": "🎺",
+     "bucket": 1,
+     "conceptKey": "art.music.wind"
+    },
+    {
+     "label": "Guitar",
+     "emoji": "🎸",
+     "bucket": 2,
+     "conceptKey": "art.music.strings"
+    },
+    {
+     "label": "Maracas",
+     "emoji": "🪇",
+     "bucket": 0,
+     "conceptKey": "art.music.percussion"
+    },
+    {
+     "label": "Saxophone",
+     "emoji": "🎷",
+     "bucket": 1,
+     "conceptKey": "art.music.wind"
+    },
+    {
+     "label": "Violin",
+     "emoji": "🎻",
+     "bucket": 2,
+     "conceptKey": "art.music.strings"
+    },
+    {
+     "label": "Flute",
+     "emoji": "🪈",
+     "bucket": 1,
+     "conceptKey": "art.music.wind"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "schemaVersion": 1,
+ "id": "reading-letter-a-lesson-seedling-01",
+ "format": "lesson",
+ "title": "The Letter A",
+ "subject": "reading",
+ "topic": "letter-a",
+ "band": "seedling",
+ "emoji": "🅰️",
+ "pappySays": "Let's meet the letter A! It's the very first letter.",
+ "concepts": [
+  {
+   "key": "reading.letters.a-shape",
+   "summary": "Recognizes the letter A"
+  },
+  {
+   "key": "reading.letters.a-sound",
+   "summary": "Knows A is for apple, alligator, airplane"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "This is A!",
+    "say": "This is the letter A. Big A, and little a.",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "A   a"
+     },
+     {
+      "kind": "text",
+      "text": "Big A and little a."
+     }
+    ]
+   },
+   {
+    "heading": "A is for Apple",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🍎",
+      "caption": "Apple starts with A."
+     }
+    ]
+   },
+   {
+    "heading": "A is for Alligator",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🐊",
+      "caption": "Alligator starts with A."
+     }
+    ]
+   },
+   {
+    "heading": "A is for Airplane",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "✈️",
+      "caption": "Airplane starts with A. Zoom!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one starts with A?",
+       "choices": [
+        {
+         "emoji": "🐶",
+         "label": "Dog"
+        },
+        {
+         "emoji": "🍎",
+         "label": "Apple"
+        },
+        {
+         "emoji": "🐱",
+         "label": "Cat"
+        }
+       ],
+       "answer": 1,
+       "explain": "A is for apple!",
+       "conceptKey": "reading.letters.a-sound"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Draw a big A in the air with your finger!"
+     }
+    ]
+   }
+  ]
+ }
+}

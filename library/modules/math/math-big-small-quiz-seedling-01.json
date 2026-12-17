@@ -1,0 +1,93 @@
+{
+ "schemaVersion": 1,
+ "id": "math-big-small-quiz-seedling-01",
+ "format": "quiz",
+ "title": "Big or Small?",
+ "subject": "math",
+ "topic": "big-and-small",
+ "band": "seedling",
+ "emoji": "🐘",
+ "pappySays": "Some things are big and some are small. Can you tell which is bigger?",
+ "concepts": [
+  {
+   "key": "math.compare.bigger",
+   "summary": "Can pick the bigger of two things"
+  },
+  {
+   "key": "math.compare.smaller",
+   "summary": "Can pick the smaller of two things"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "Which one is bigger?",
+    "choices": [
+     {
+      "emoji": "🐘",
+      "label": "Elephant"
+     },
+     {
+      "emoji": "🐭",
+      "label": "Mouse"
+     }
+    ],
+    "answer": 0,
+    "explain": "The elephant is big, big, big!",
+    "conceptKey": "math.compare.bigger"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which one is smaller?",
+    "choices": [
+     {
+      "emoji": "🐜",
+      "label": "Ant"
+     },
+     {
+      "emoji": "🐻",
+      "label": "Bear"
+     }
+    ],
+    "answer": 0,
+    "explain": "The ant is tiny!",
+    "conceptKey": "math.compare.smaller"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which one is bigger?",
+    "choices": [
+     {
+      "emoji": "🐞",
+      "label": "Ladybug"
+     },
+     {
+      "emoji": "🦒",
+      "label": "Giraffe"
+     }
+    ],
+    "answer": 1,
+    "explain": "The giraffe is very tall!",
+    "conceptKey": "math.compare.bigger"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which one is smaller?",
+    "choices": [
+     {
+      "emoji": "🚌",
+      "label": "Bus"
+     },
+     {
+      "emoji": "⚽",
+      "label": "Ball"
+     }
+    ],
+    "answer": 1,
+    "explain": "The ball is smaller than a bus!",
+    "conceptKey": "math.compare.smaller"
+   }
+  ]
+ }
+}

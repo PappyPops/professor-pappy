@@ -1,0 +1,75 @@
+{
+ "schemaVersion": 1,
+ "id": "science-day-night-game-seedling-01",
+ "format": "game",
+ "title": "Day or Night?",
+ "subject": "science",
+ "topic": "day-and-night",
+ "band": "seedling",
+ "emoji": "🌙",
+ "pappySays": "Some things happen in the day, and some at night. Let's sort them!",
+ "concepts": [
+  {
+   "key": "science.day-night.day-things",
+   "summary": "Rainbows and beach play happen in daytime"
+  },
+  {
+   "key": "science.day-night.night-things",
+   "summary": "Stars, owls and bedtime belong to night"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "sort",
+   "prompt": "Day or night? Tap the right one!",
+   "buckets": [
+    {
+     "label": "Day",
+     "emoji": "☀️"
+    },
+    {
+     "label": "Night",
+     "emoji": "🌙"
+    }
+   ],
+   "items": [
+    {
+     "label": "Stars",
+     "emoji": "⭐",
+     "bucket": 1,
+     "conceptKey": "science.day-night.night-things"
+    },
+    {
+     "label": "Rainbow",
+     "emoji": "🌈",
+     "bucket": 0,
+     "conceptKey": "science.day-night.day-things"
+    },
+    {
+     "label": "Owl",
+     "emoji": "🦉",
+     "bucket": 1,
+     "conceptKey": "science.day-night.night-things"
+    },
+    {
+     "label": "Beach",
+     "emoji": "🏖️",
+     "bucket": 0,
+     "conceptKey": "science.day-night.day-things"
+    },
+    {
+     "label": "Bedtime",
+     "emoji": "😴",
+     "bucket": 1,
+     "conceptKey": "science.day-night.night-things"
+    },
+    {
+     "label": "Rooster",
+     "emoji": "🐓",
+     "bucket": 0,
+     "conceptKey": "science.day-night.day-things"
+    }
+   ]
+  }
+ }
+}

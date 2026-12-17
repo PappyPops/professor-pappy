@@ -1,0 +1,112 @@
+{
+ "schemaVersion": 1,
+ "id": "math-counting-lesson-seedling-01",
+ "format": "lesson",
+ "title": "Count to 5 with Pappy",
+ "subject": "math",
+ "topic": "counting-to-5",
+ "band": "seedling",
+ "emoji": "🦆",
+ "pappySays": "Let's count some ducks! Point with your finger and count with me.",
+ "concepts": [
+  {
+   "key": "math.counting.to-5",
+   "summary": "Counts objects from 1 to 5"
+  },
+  {
+   "key": "math.counting.one-to-one",
+   "summary": "Touches one thing per number when counting"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "say": "One. One duck.",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🦆",
+      "n": 1,
+      "caption": "1 — one duck"
+     }
+    ]
+   },
+   {
+    "say": "One, two. Two ducks.",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🦆",
+      "n": 2,
+      "caption": "2 — two ducks"
+     }
+    ]
+   },
+   {
+    "say": "One, two, three. Three ducks.",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🦆",
+      "n": 3,
+      "caption": "3 — three ducks"
+     }
+    ]
+   },
+   {
+    "say": "One, two, three, four. Four ducks.",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🦆",
+      "n": 4,
+      "caption": "4 — four ducks"
+     }
+    ]
+   },
+   {
+    "say": "One, two, three, four, five. Five ducks! Quack quack!",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🦆",
+      "n": 5,
+      "caption": "5 — five ducks"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🐞",
+      "n": 3
+     },
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "How many ladybugs?",
+       "choices": [
+        "2",
+        "3",
+        "5"
+       ],
+       "answer": 1,
+       "explain": "One, two, three. Three ladybugs!",
+       "conceptKey": "math.counting.to-5"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Hold up five fingers. Count them with me!"
+     }
+    ]
+   }
+  ]
+ }
+}

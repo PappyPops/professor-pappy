@@ -1,0 +1,142 @@
+{
+ "schemaVersion": 1,
+ "id": "geography-land-water-lesson-sprout-01",
+ "format": "lesson",
+ "title": "Land and Water",
+ "subject": "geography",
+ "topic": "land-and-water",
+ "band": "sprout",
+ "emoji": "🗺️",
+ "pappySays": "Our Earth has land and water. On a map, water is usually blue and land is green or brown.",
+ "concepts": [
+  {
+   "key": "geography.earth.mostly-water",
+   "summary": "Most of Earth is covered by water"
+  },
+  {
+   "key": "geography.water.ocean-lake-river",
+   "summary": "Oceans, lakes and rivers are water"
+  },
+  {
+   "key": "geography.land.mountain-island",
+   "summary": "Mountains and islands are land"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Mostly water!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌎",
+      "caption": "Most of the Earth is covered with water."
+     }
+    ]
+   },
+   {
+    "heading": "Ocean",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌊",
+      "caption": "An ocean is a giant body of salty water."
+     },
+     {
+      "kind": "text",
+      "text": "Whales and dolphins live in the ocean."
+     }
+    ]
+   },
+   {
+    "heading": "River and lake",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "A river is water that flows, like a long wiggly road of water."
+     },
+     {
+      "kind": "text",
+      "text": "A lake is water with land all around it."
+     }
+    ]
+   },
+   {
+    "heading": "Mountain",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🏔️",
+      "caption": "A mountain is very tall land."
+     }
+    ]
+   },
+   {
+    "heading": "Island",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🏝️",
+      "caption": "An island is land with water all around it."
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one is water?",
+       "choices": [
+        {
+         "emoji": "🏔️",
+         "label": "Mountain"
+        },
+        {
+         "emoji": "🌊",
+         "label": "Ocean"
+        },
+        {
+         "emoji": "🏝️",
+         "label": "Island"
+        }
+       ],
+       "answer": 1,
+       "explain": "The ocean is water. Splash!",
+       "conceptKey": "geography.water.ocean-lake-river"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Land with water all around it is called...",
+       "choices": [
+        {
+         "emoji": "🏝️",
+         "label": "An island"
+        },
+        {
+         "emoji": "🏞️",
+         "label": "A river"
+        },
+        {
+         "emoji": "🌊",
+         "label": "An ocean"
+        }
+       ],
+       "answer": 0,
+       "explain": "An island has water all around it!",
+       "conceptKey": "geography.land.mountain-island"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

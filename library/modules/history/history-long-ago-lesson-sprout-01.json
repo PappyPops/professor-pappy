@@ -1,0 +1,122 @@
+{
+ "schemaVersion": 1,
+ "id": "history-long-ago-lesson-sprout-01",
+ "format": "lesson",
+ "title": "Long Ago and Today",
+ "subject": "history",
+ "topic": "then-and-now",
+ "band": "sprout",
+ "emoji": "🕯️",
+ "pappySays": "When Pappy's great-great-grandparents were little, life was very different! Let's look.",
+ "concepts": [
+  {
+   "key": "history.then-now.light",
+   "summary": "Long ago people used candles and oil lamps for light"
+  },
+  {
+   "key": "history.then-now.travel",
+   "summary": "Long ago people rode horses or walked; today we have cars"
+  },
+  {
+   "key": "history.then-now.phones",
+   "summary": "Old phones had cords; today's phones fit in a pocket"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Lights",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Long ago, there were no light bulbs. People used candles and oil lamps."
+     },
+     {
+      "kind": "picture",
+      "emoji": "🕯️",
+      "caption": "Long ago"
+     },
+     {
+      "kind": "picture",
+      "emoji": "💡",
+      "caption": "Today"
+     }
+    ]
+   },
+   {
+    "heading": "Getting around",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Long ago, people walked or rode horses. Today we ride in cars."
+     },
+     {
+      "kind": "picture",
+      "emoji": "🐎",
+      "caption": "Long ago"
+     },
+     {
+      "kind": "picture",
+      "emoji": "🚗",
+      "caption": "Today"
+     }
+    ]
+   },
+   {
+    "heading": "Phones",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Phones used to hang on the wall with a cord. Now they fit in your pocket!"
+     },
+     {
+      "kind": "picture",
+      "emoji": "☎️",
+      "caption": "Long ago"
+     },
+     {
+      "kind": "picture",
+      "emoji": "📱",
+      "caption": "Today"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Long ago, what did people use for light?",
+       "choices": [
+        {
+         "emoji": "🕯️",
+         "label": "Candles"
+        },
+        {
+         "emoji": "💡",
+         "label": "Light bulbs"
+        },
+        {
+         "emoji": "📱",
+         "label": "Phones"
+        }
+       ],
+       "answer": 0,
+       "explain": "Candles! There were no light bulbs yet.",
+       "conceptKey": "history.then-now.light"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Ask a grown-up: what was different when they were little?"
+     }
+    ]
+   }
+  ]
+ }
+}

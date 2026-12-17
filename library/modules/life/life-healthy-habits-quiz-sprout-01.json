@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "id": "life-healthy-habits-quiz-sprout-01",
+ "format": "quiz",
+ "title": "Healthy Habits",
+ "subject": "life",
+ "topic": "healthy-habits",
+ "band": "sprout",
+ "emoji": "🪥",
+ "pappySays": "Strong bodies need good habits. Let's see what you know!",
+ "concepts": [
+  {
+   "key": "life.health.brush-teeth",
+   "summary": "Brush teeth two times a day"
+  },
+  {
+   "key": "life.health.wash-hands",
+   "summary": "Wash hands with soap before eating"
+  },
+  {
+   "key": "life.health.sleep",
+   "summary": "Sleep helps your body grow"
+  },
+  {
+   "key": "life.health.water",
+   "summary": "Water is a healthy drink"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "How many times a day should you brush your teeth?",
+    "choices": [
+     "1",
+     "2",
+     "5"
+    ],
+    "answer": 1,
+    "explain": "Brush two times a day: morning and bedtime!",
+    "conceptKey": "life.health.brush-teeth",
+    "picture": "🪥"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Before you eat, you should...",
+    "choices": [
+     {
+      "emoji": "🧼",
+      "label": "Wash my hands"
+     },
+     {
+      "emoji": "📺",
+      "label": "Watch TV"
+     },
+     {
+      "emoji": "🧦",
+      "label": "Put on socks"
+     }
+    ],
+    "answer": 0,
+    "explain": "Wash your hands with soap to wash away germs!",
+    "conceptKey": "life.health.wash-hands"
+   },
+   {
+    "type": "truefalse",
+    "prompt": "Sleeping helps your body grow strong.",
+    "answer": true,
+    "explain": "That's true! Your body grows while you sleep.",
+    "conceptKey": "life.health.sleep",
+    "picture": "😴"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which drink is best when you're thirsty?",
+    "choices": [
+     {
+      "emoji": "🥤",
+      "label": "Soda"
+     },
+     {
+      "emoji": "💧",
+      "label": "Water"
+     },
+     {
+      "emoji": "🧃",
+      "label": "Candy juice"
+     }
+    ],
+    "answer": 1,
+    "explain": "Water is the best drink for your body!",
+    "conceptKey": "life.health.water"
+   }
+  ]
+ }
+}

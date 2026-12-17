@@ -1,0 +1,113 @@
+{
+ "schemaVersion": 1,
+ "id": "life-feelings-lesson-seedling-01",
+ "format": "lesson",
+ "title": "How Do I Feel?",
+ "subject": "life",
+ "topic": "feelings",
+ "band": "seedling",
+ "emoji": "😊",
+ "pappySays": "Everybody has feelings. Let's look at some faces!",
+ "concepts": [
+  {
+   "key": "life.feelings.happy",
+   "summary": "Recognizes a happy face"
+  },
+  {
+   "key": "life.feelings.sad",
+   "summary": "Recognizes a sad face"
+  },
+  {
+   "key": "life.feelings.calm-down",
+   "summary": "Knows a deep breath helps big feelings"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Happy",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "😀",
+      "caption": "Happy! A big smile."
+     }
+    ]
+   },
+   {
+    "heading": "Sad",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "😢",
+      "caption": "Sad. Some tears."
+     },
+     {
+      "kind": "text",
+      "text": "A hug can help!"
+     }
+    ]
+   },
+   {
+    "heading": "Mad",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "😠",
+      "caption": "Mad. A grumpy face."
+     },
+     {
+      "kind": "text",
+      "text": "Take a big breath. In... and out."
+     }
+    ]
+   },
+   {
+    "heading": "Sleepy",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "😴",
+      "caption": "Sleepy. Time for a nap!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which face is happy?",
+       "choices": [
+        {
+         "emoji": "😢",
+         "label": "Sad"
+        },
+        {
+         "emoji": "😀",
+         "label": "Happy"
+        },
+        {
+         "emoji": "😠",
+         "label": "Mad"
+        }
+       ],
+       "answer": 1,
+       "explain": "That's a happy smile!",
+       "conceptKey": "life.feelings.happy"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Show me your happiest smile! Now take a big breath like a balloon."
+     }
+    ]
+   }
+  ]
+ }
+}

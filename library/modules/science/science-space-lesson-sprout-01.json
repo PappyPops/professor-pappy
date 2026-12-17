@@ -1,0 +1,146 @@
+{
+ "schemaVersion": 1,
+ "id": "science-space-lesson-sprout-01",
+ "format": "lesson",
+ "title": "Sun, Moon and Earth",
+ "subject": "science",
+ "topic": "space-basics",
+ "band": "sprout",
+ "emoji": "🚀",
+ "pappySays": "Put on your space helmet! We're blasting off to look at the Sun, the Moon and our Earth.",
+ "concepts": [
+  {
+   "key": "science.space.sun-is-star",
+   "summary": "The Sun is a star"
+  },
+  {
+   "key": "science.space.earth-orbits-sun",
+   "summary": "Earth goes around the Sun"
+  },
+  {
+   "key": "science.space.moon-orbits-earth",
+   "summary": "The Moon goes around the Earth"
+  },
+  {
+   "key": "science.space.eight-planets",
+   "summary": "There are 8 planets; Earth is our home"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "The Sun is a star!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "☀️",
+      "caption": "The Sun is a giant, hot star."
+     },
+     {
+      "kind": "text",
+      "text": "It looks small because it is very, very far away."
+     }
+    ]
+   },
+   {
+    "heading": "Our Earth",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌍",
+      "caption": "Earth is our home planet."
+     },
+     {
+      "kind": "text",
+      "text": "Earth goes around and around the Sun. One trip takes a whole year!"
+     }
+    ]
+   },
+   {
+    "heading": "The Moon",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌕",
+      "caption": "The Moon goes around the Earth."
+     },
+     {
+      "kind": "funFact",
+      "text": "Astronauts have walked on the Moon!"
+     }
+    ]
+   },
+   {
+    "heading": "8 planets",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🪐",
+      "n": 8,
+      "caption": "There are 8 planets that go around our Sun."
+     },
+     {
+      "kind": "text",
+      "text": "Jupiter is the biggest planet."
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "What is the Sun?",
+       "choices": [
+        {
+         "emoji": "⭐",
+         "label": "A star"
+        },
+        {
+         "emoji": "🌍",
+         "label": "A planet"
+        },
+        {
+         "emoji": "☁️",
+         "label": "A cloud"
+        }
+       ],
+       "answer": 0,
+       "explain": "The Sun is a star, the closest star to us!",
+       "conceptKey": "science.space.sun-is-star"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "What goes around the Earth?",
+       "choices": [
+        {
+         "emoji": "☀️",
+         "label": "The Sun"
+        },
+        {
+         "emoji": "🌕",
+         "label": "The Moon"
+        },
+        {
+         "emoji": "🪐",
+         "label": "Jupiter"
+        }
+       ],
+       "answer": 1,
+       "explain": "The Moon goes around the Earth!",
+       "conceptKey": "science.space.moon-orbits-earth"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,51 +1,65 @@
-import { useEffect, useState } from "react";
-import PappyOwl from "./components/PappyOwl";
+import { useCallback, useEffect, useState } from "react";
+import { api, ApiError } from "./lib/api";
+import { bandFor, type Band } from "./lib/bands";
+import type { ChildProfile } from "./lib/types";
+import { Loading } from "./components/ui";
+import Setup from "./screens/Setup";
+import Hub from "./screens/Hub";
+import SubjectScreen from "./screens/Subject";
+import Player from "./screens/Player";
+import Ask from "./screens/Ask";
+import Pappy from "./screens/Pappy";
+import AvatarPick from "./screens/AvatarPick";
 
-type Health = { ok: boolean; learners: number } | null;
-
-/**
- * Phase 0 welcome screen. It proves three things on a real tablet:
- * the site loads, the Seedling-size theme renders, and the Cloudflare
- * function can reach the D1 database.
- */
-export default function App() {
-  const [health, setHealth] = useState<Health>(null);
-  const [failed, setFailed] = useState(false);
-
+/** Current hash route, e.g. "#/play/science-weather-lesson-sprout-01" → ["play", "science-…"]. */
+function useRoute(): string[] {
+  const read = () => window.location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+  const [route, setRoute] = useState(read);
   useEffect(() => {
-    document.documentElement.dataset.band = "seedling";
-    fetch("/api/health")
-      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((h: Health) => setHealth(h))
-      .catch(() => setFailed(true));
+    const on = () => setRoute(read());
+    window.addEventListener("hashchange", on);
+    return () => window.removeEventListener("hashchange", on);
+  }, []);
+  return route;
+}
+
+export type Learner = ChildProfile & { band: Band };
+
+export default function App() {
+  const route = useRoute();
+  const [child, setChild] = useState<Learner | null | undefined>(undefined);
+
+  const loadMe = useCallback(() => {
+    api
+      .me()
+      .then(({ child }) => setChild({ ...child, band: bandFor(child.birthDate, child.bandOverride) }))
+      .catch((e) => setChild(e instanceof ApiError && e.status === 401 ? null : null));
   }, []);
 
-  return (
-    <main className="min-h-full flex flex-col items-center justify-center gap-[var(--gap)] p-8 text-center">
-      <PappyOwl size={200} className="animate-bob drop-shadow-md" />
-      <h1 className="font-extrabold text-pappy-dark text-[length:var(--text-title)] leading-tight">
-        Professor Pappy
-      </h1>
-      <p className="text-[length:var(--text-body)] text-ink-soft max-w-xl">
-        Hoot hoot! The classroom is almost ready. Big adventures are coming soon!
-      </p>
+  useEffect(loadMe, [loadMe]);
 
-      <div
-        className="mt-2 inline-flex items-center gap-3 rounded-full px-6 py-3 text-lg font-semibold bg-white shadow-sm"
-        aria-live="polite"
-      >
-        <span
-          className={
-            "inline-block h-4 w-4 rounded-full " +
-            (health?.ok ? "bg-grass" : failed ? "bg-berry" : "bg-sun")
-          }
-        />
-        {health?.ok
-          ? `Classroom connected · ${health.learners} learners`
-          : failed
-            ? "Classroom not connected yet"
-            : "Checking the classroom…"}
-      </div>
-    </main>
-  );
+  // Age band drives sizes and colors through CSS variables.
+  useEffect(() => {
+    document.documentElement.dataset.band = route[0] === "pappy" ? "adventurer" : (child?.band ?? "sprout");
+  }, [child, route]);
+
+  // Pappy's Dashboard works on any device, set up or not.
+  if (route[0] === "pappy") return <Pappy onDeviceChanged={loadMe} />;
+
+  if (child === undefined) return <Loading />;
+  if (child === null || route[0] === "setup") return <Setup onDone={loadMe} />;
+  if (!child.avatar) return <AvatarPick child={child} onDone={loadMe} />;
+
+  switch (route[0]) {
+    case "subject":
+      return <SubjectScreen child={child} subject={route[1]} />;
+    case "play":
+      return <Player key={route[1]} child={child} moduleId={route[1]} />;
+    case "ask":
+      return <Ask child={child} />;
+    case "buddy":
+      return <AvatarPick child={child} onDone={loadMe} />;
+    default:
+      return <Hub child={child} />;
+  }
 }

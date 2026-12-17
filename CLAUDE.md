@@ -23,5 +23,11 @@ https://claude.ai/artifact/R8YZ2xCReguEgGBeLh6rNU
   to research this and get back to you tomorrow. Thank you for being so curious!"
 - Public endpoints never return children's names or data without the tablet cookie or dashboard PIN.
 
+## Lessons
+- Source modules: `library/modules/<subject>/<id>.json` (rules in `library/README.md`, types in `src/lib/types.ts`).
+- Children: Selah `kid_selah` (Seedling), Adaya `kid_adaya` (Sprout + Explorer stretch).
+- Pappy pastes "Copy for Claude" text from the dashboard: write one module per waiting question with
+  `forRequest` = its id and `forChild`, build (`npm run build` must pass), commit, push.
+
 ## Commands
 - `npm run dev` · `npm run build` · `npm run typecheck`

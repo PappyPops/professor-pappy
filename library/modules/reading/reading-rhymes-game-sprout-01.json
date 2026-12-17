@@ -1,0 +1,81 @@
+{
+ "schemaVersion": 1,
+ "id": "reading-rhymes-game-sprout-01",
+ "format": "game",
+ "title": "Rhyme Time",
+ "subject": "reading",
+ "topic": "rhyming",
+ "band": "sprout",
+ "emoji": "🎩",
+ "pappySays": "Words that rhyme sound alike at the end, like cat and hat! Let's match the rhyming words.",
+ "concepts": [
+  {
+   "key": "reading.rhyme.at",
+   "summary": "Cat rhymes with hat"
+  },
+  {
+   "key": "reading.rhyme.ox",
+   "summary": "Fox rhymes with box"
+  },
+  {
+   "key": "reading.rhyme.ee",
+   "summary": "Bee rhymes with tree"
+  },
+  {
+   "key": "reading.rhyme.og",
+   "summary": "Frog rhymes with log"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "match",
+   "prompt": "Tap a word, then tap the one that rhymes!",
+   "pairs": [
+    {
+     "left": {
+      "emoji": "🐱",
+      "label": "Cat"
+     },
+     "right": {
+      "emoji": "🎩",
+      "label": "Hat"
+     },
+     "conceptKey": "reading.rhyme.at"
+    },
+    {
+     "left": {
+      "emoji": "🦊",
+      "label": "Fox"
+     },
+     "right": {
+      "emoji": "📦",
+      "label": "Box"
+     },
+     "conceptKey": "reading.rhyme.ox"
+    },
+    {
+     "left": {
+      "emoji": "🐝",
+      "label": "Bee"
+     },
+     "right": {
+      "emoji": "🌳",
+      "label": "Tree"
+     },
+     "conceptKey": "reading.rhyme.ee"
+    },
+    {
+     "left": {
+      "emoji": "🐸",
+      "label": "Frog"
+     },
+     "right": {
+      "emoji": "🪵",
+      "label": "Log"
+     },
+     "conceptKey": "reading.rhyme.og"
+    }
+   ]
+  }
+ }
+}

@@ -7,9 +7,15 @@ Claude writes them in Pappy's Claude chats (no API key, no cost) and commits the
 
 ```
 library/
-  modules/<subject>/<module-id>.json   one module per file
-  index.json                           generated list of all modules (id, subject, topic, format, band, concepts)
+  modules/<subject>/<module-id>.json   one module per file (source of truth)
 ```
+`npm run library` (also part of `npm run build`) validates every module and writes the served copies to
+`public/library/` (index.json + modules/<id>.json). That folder is generated; don't edit or commit it.
+
+Module shape: see `src/lib/types.ts` (`Module`, `Block`, `Question`, `Game`). Little-kid friendly extras:
+`picture` and `count` blocks (emoji), picture choices `{ "emoji", "label" }`, `match` and `sort` games.
+To answer a child's question, set `"forRequest": "<request id>"` (from "Copy for Claude") and usually
+`"forChild": ["kid_adaya"]` — the hub then shows it as "Pappy answered your question!".
 
 Module ids: `<subject>-<topic>-<format>-<band>-<nn>`, for example `science-volcanoes-lesson-sprout-01`.
 

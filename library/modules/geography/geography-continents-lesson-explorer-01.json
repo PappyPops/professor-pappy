@@ -1,0 +1,115 @@
+{
+ "schemaVersion": 1,
+ "id": "geography-continents-lesson-explorer-01",
+ "format": "lesson",
+ "title": "The Seven Continents",
+ "subject": "geography",
+ "topic": "continents",
+ "band": "explorer",
+ "emoji": "🌍",
+ "pappySays": "The land on Earth is split into seven giant pieces called continents. Let's visit them!",
+ "concepts": [
+  {
+   "key": "geography.continents.seven",
+   "summary": "There are seven continents"
+  },
+  {
+   "key": "geography.continents.north-america",
+   "summary": "We live in North America"
+  },
+  {
+   "key": "geography.continents.antarctica",
+   "summary": "Antarctica is the icy continent at the South Pole"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Seven continents",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🗺️",
+      "n": 7,
+      "caption": "There are 7 continents."
+     },
+     {
+      "kind": "text",
+      "text": "North America, South America, Europe, Africa, Asia, Australia and Antarctica."
+     }
+    ]
+   },
+   {
+    "heading": "Where we live",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌎",
+      "caption": "We live in North America."
+     },
+     {
+      "kind": "text",
+      "text": "Louisiana and Florida are both in the United States, in North America."
+     }
+    ]
+   },
+   {
+    "heading": "The biggest",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Asia is the biggest continent. More people live there than anywhere else."
+     }
+    ]
+   },
+   {
+    "heading": "The coldest",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🐧",
+      "caption": "Antarctica is covered in ice. Penguins live there!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "How many continents are there?",
+       "choices": [
+        "5",
+        "7",
+        "10"
+       ],
+       "answer": 1,
+       "explain": "There are seven continents!",
+       "conceptKey": "geography.continents.seven"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which continent do we live on?",
+       "choices": [
+        "North America",
+        "Africa",
+        "Antarctica"
+       ],
+       "answer": 0,
+       "explain": "We live in North America!",
+       "conceptKey": "geography.continents.north-america"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

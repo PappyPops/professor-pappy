@@ -1,0 +1,87 @@
+{
+ "schemaVersion": 1,
+ "id": "science-living-game-sprout-01",
+ "format": "game",
+ "title": "Living or Not Living?",
+ "subject": "science",
+ "topic": "living-things",
+ "band": "sprout",
+ "emoji": "🌱",
+ "pappySays": "Living things grow, eat and breathe. Rocks and toys don't! Let's sort them.",
+ "concepts": [
+  {
+   "key": "science.living.alive",
+   "summary": "Animals and plants are living things"
+  },
+  {
+   "key": "science.living.not-alive",
+   "summary": "Rocks, toys and cars are not living"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "sort",
+   "prompt": "Is it living or not living?",
+   "buckets": [
+    {
+     "label": "Living",
+     "emoji": "🌱"
+    },
+    {
+     "label": "Not living",
+     "emoji": "🪨"
+    }
+   ],
+   "items": [
+    {
+     "label": "Dog",
+     "emoji": "🐕",
+     "bucket": 0,
+     "conceptKey": "science.living.alive"
+    },
+    {
+     "label": "Rock",
+     "emoji": "🪨",
+     "bucket": 1,
+     "conceptKey": "science.living.not-alive"
+    },
+    {
+     "label": "Tree",
+     "emoji": "🌳",
+     "bucket": 0,
+     "conceptKey": "science.living.alive"
+    },
+    {
+     "label": "Car",
+     "emoji": "🚗",
+     "bucket": 1,
+     "conceptKey": "science.living.not-alive"
+    },
+    {
+     "label": "Fish",
+     "emoji": "🐟",
+     "bucket": 0,
+     "conceptKey": "science.living.alive"
+    },
+    {
+     "label": "Ball",
+     "emoji": "⚽",
+     "bucket": 1,
+     "conceptKey": "science.living.not-alive"
+    },
+    {
+     "label": "Flower",
+     "emoji": "🌻",
+     "bucket": 0,
+     "conceptKey": "science.living.alive"
+    },
+    {
+     "label": "Teddy bear",
+     "emoji": "🧸",
+     "bucket": 1,
+     "conceptKey": "science.living.not-alive"
+    }
+   ]
+  }
+ }
+}

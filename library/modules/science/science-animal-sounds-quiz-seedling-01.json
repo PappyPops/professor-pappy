@@ -1,0 +1,117 @@
+{
+ "schemaVersion": 1,
+ "id": "science-animal-sounds-quiz-seedling-01",
+ "format": "quiz",
+ "title": "Who Says Moo?",
+ "subject": "science",
+ "topic": "animal-sounds",
+ "band": "seedling",
+ "emoji": "🐄",
+ "pappySays": "Animals make all kinds of sounds. Can you guess who is talking?",
+ "concepts": [
+  {
+   "key": "science.animals.cow-moo",
+   "summary": "A cow says moo"
+  },
+  {
+   "key": "science.animals.dog-woof",
+   "summary": "A dog says woof"
+  },
+  {
+   "key": "science.animals.duck-quack",
+   "summary": "A duck says quack"
+  },
+  {
+   "key": "science.animals.cat-meow",
+   "summary": "A cat says meow"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "Who says moo?",
+    "choices": [
+     {
+      "emoji": "🐄",
+      "label": "Cow"
+     },
+     {
+      "emoji": "🐶",
+      "label": "Dog"
+     },
+     {
+      "emoji": "🦆",
+      "label": "Duck"
+     }
+    ],
+    "answer": 0,
+    "explain": "The cow says moo!",
+    "conceptKey": "science.animals.cow-moo"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Who says woof?",
+    "choices": [
+     {
+      "emoji": "🐱",
+      "label": "Cat"
+     },
+     {
+      "emoji": "🐶",
+      "label": "Dog"
+     },
+     {
+      "emoji": "🐄",
+      "label": "Cow"
+     }
+    ],
+    "answer": 1,
+    "explain": "The dog says woof woof!",
+    "conceptKey": "science.animals.dog-woof"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Who says quack?",
+    "choices": [
+     {
+      "emoji": "🦆",
+      "label": "Duck"
+     },
+     {
+      "emoji": "🐱",
+      "label": "Cat"
+     },
+     {
+      "emoji": "🐷",
+      "label": "Pig"
+     }
+    ],
+    "answer": 0,
+    "explain": "The duck says quack quack!",
+    "conceptKey": "science.animals.duck-quack"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Who says meow?",
+    "choices": [
+     {
+      "emoji": "🐷",
+      "label": "Pig"
+     },
+     {
+      "emoji": "🐄",
+      "label": "Cow"
+     },
+     {
+      "emoji": "🐱",
+      "label": "Cat"
+     }
+    ],
+    "answer": 2,
+    "explain": "The cat says meow!",
+    "conceptKey": "science.animals.cat-meow"
+   }
+  ]
+ }
+}

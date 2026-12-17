@@ -1,0 +1,149 @@
+{
+ "schemaVersion": 1,
+ "id": "reading-letter-sounds-lesson-sprout-01",
+ "format": "lesson",
+ "title": "Letter Sounds: B, M and S",
+ "subject": "reading",
+ "topic": "letter-sounds",
+ "band": "sprout",
+ "emoji": "🔤",
+ "pappySays": "Every letter makes a sound. Let's make some silly sounds together!",
+ "concepts": [
+  {
+   "key": "reading.phonics.b",
+   "summary": "B says /b/ as in ball and bear"
+  },
+  {
+   "key": "reading.phonics.m",
+   "summary": "M says /m/ as in moon and monkey"
+  },
+  {
+   "key": "reading.phonics.s",
+   "summary": "S says /s/ as in sun and snake"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "B says buh",
+    "say": "B says buh. Buh, buh, ball! Buh, buh, bear!",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "B b  —  buh, buh"
+     },
+     {
+      "kind": "count",
+      "emoji": "⚽",
+      "n": 1,
+      "caption": "B is for ball"
+     },
+     {
+      "kind": "picture",
+      "emoji": "🐻",
+      "caption": "B is for bear"
+     }
+    ]
+   },
+   {
+    "heading": "M says mmm",
+    "say": "M says mmm, like something yummy! Mmm, moon. Mmm, monkey.",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "M m  —  mmm"
+     },
+     {
+      "kind": "picture",
+      "emoji": "🌙",
+      "caption": "M is for moon"
+     },
+     {
+      "kind": "picture",
+      "emoji": "🐒",
+      "caption": "M is for monkey"
+     }
+    ]
+   },
+   {
+    "heading": "S says sss",
+    "say": "S says sss, like a snake! Sss, sun. Sss, snake.",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "S s  —  sss"
+     },
+     {
+      "kind": "picture",
+      "emoji": "🐍",
+      "caption": "S is for snake. Sssss!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one starts with the buh sound?",
+       "choices": [
+        {
+         "emoji": "🌙",
+         "label": "Moon"
+        },
+        {
+         "emoji": "🐻",
+         "label": "Bear"
+        },
+        {
+         "emoji": "☀️",
+         "label": "Sun"
+        }
+       ],
+       "answer": 1,
+       "explain": "Bear starts with B. Buh, buh, bear!",
+       "conceptKey": "reading.phonics.b"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one starts with the sss sound?",
+       "choices": [
+        {
+         "emoji": "☀️",
+         "label": "Sun"
+        },
+        {
+         "emoji": "🐒",
+         "label": "Monkey"
+        },
+        {
+         "emoji": "⚽",
+         "label": "Ball"
+        }
+       ],
+       "answer": 0,
+       "explain": "Sun starts with S. Sss, sun!",
+       "conceptKey": "reading.phonics.s"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Look around the room. Can you find something that starts with mmm?"
+     }
+    ]
+   }
+  ]
+ }
+}

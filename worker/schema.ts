@@ -58,6 +58,11 @@ export const SCHEMA: string[] = [
     answer_module_id TEXT,
     created_at TEXT NOT NULL DEFAULT (datetime('now')),
     UNIQUE (child_id, asked_on))`,
+  `CREATE TABLE IF NOT EXISTS session (
+    token TEXT PRIMARY KEY,
+    kind TEXT NOT NULL,
+    child_id TEXT REFERENCES child(id),
+    created_at TEXT NOT NULL DEFAULT (datetime('now')))`,
 ];
 
 /** First learners. INSERT OR IGNORE keeps this safe to run on every cold start. */

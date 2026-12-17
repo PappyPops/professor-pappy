@@ -1,0 +1,153 @@
+{
+ "schemaVersion": 1,
+ "id": "art-colors-lesson-seedling-01",
+ "format": "lesson",
+ "title": "Colors All Around",
+ "subject": "art",
+ "topic": "colors",
+ "band": "seedling",
+ "emoji": "🌈",
+ "pappySays": "Hoot hoot! Let's go on a color hunt!",
+ "concepts": [
+  {
+   "key": "art.colors.red",
+   "summary": "Knows the color red (apple, strawberry)"
+  },
+  {
+   "key": "art.colors.yellow",
+   "summary": "Knows the color yellow (banana, sun)"
+  },
+  {
+   "key": "art.colors.blue",
+   "summary": "Knows the color blue (blueberries)"
+  },
+  {
+   "key": "art.colors.green",
+   "summary": "Knows the color green (frog, leaf)"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Red!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🍎",
+      "caption": "An apple is red."
+     },
+     {
+      "kind": "text",
+      "text": "Strawberries are red too!"
+     }
+    ]
+   },
+   {
+    "heading": "Yellow!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🍌",
+      "caption": "A banana is yellow."
+     },
+     {
+      "kind": "text",
+      "text": "The sun looks yellow too!"
+     }
+    ]
+   },
+   {
+    "heading": "Blue!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🫐",
+      "caption": "Blueberries are blue."
+     },
+     {
+      "kind": "text",
+      "text": "Look up! The sky is blue."
+     }
+    ]
+   },
+   {
+    "heading": "Green!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🐸",
+      "caption": "A frog is green."
+     },
+     {
+      "kind": "text",
+      "text": "Leaves are green too!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one is red?",
+       "choices": [
+        {
+         "emoji": "🍌",
+         "label": "Banana"
+        },
+        {
+         "emoji": "🍎",
+         "label": "Apple"
+        },
+        {
+         "emoji": "🐸",
+         "label": "Frog"
+        }
+       ],
+       "answer": 1,
+       "explain": "The apple is red!",
+       "conceptKey": "art.colors.red"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one is yellow?",
+       "choices": [
+        {
+         "emoji": "🫐",
+         "label": "Blueberries"
+        },
+        {
+         "emoji": "🐸",
+         "label": "Frog"
+        },
+        {
+         "emoji": "🍌",
+         "label": "Banana"
+        }
+       ],
+       "answer": 2,
+       "explain": "The banana is yellow!",
+       "conceptKey": "art.colors.yellow"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Find something blue in your room!"
+     }
+    ]
+   }
+  ]
+ }
+}

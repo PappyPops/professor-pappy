@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 1,
+ "id": "math-shapes-lesson-seedling-01",
+ "format": "lesson",
+ "title": "Circle, Square, Triangle",
+ "subject": "math",
+ "topic": "shapes",
+ "band": "seedling",
+ "emoji": "🔺",
+ "pappySays": "Shapes are everywhere! Let's find some.",
+ "concepts": [
+  {
+   "key": "math.shapes.circle",
+   "summary": "Knows a circle is round"
+  },
+  {
+   "key": "math.shapes.square",
+   "summary": "Knows a square has 4 sides the same"
+  },
+  {
+   "key": "math.shapes.triangle",
+   "summary": "Knows a triangle has 3 sides"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Circle",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🔵",
+      "caption": "A circle is round."
+     },
+     {
+      "kind": "text",
+      "text": "A cookie is a circle! 🍪"
+     }
+    ]
+   },
+   {
+    "heading": "Square",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🟥",
+      "caption": "A square has 4 sides."
+     },
+     {
+      "kind": "text",
+      "text": "All 4 sides are the same."
+     }
+    ]
+   },
+   {
+    "heading": "Triangle",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🔺",
+      "caption": "A triangle has 3 sides."
+     },
+     {
+      "kind": "text",
+      "text": "A pizza slice is a triangle! 🍕"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one is a circle?",
+       "choices": [
+        {
+         "emoji": "🔺",
+         "label": "Triangle"
+        },
+        {
+         "emoji": "🔵",
+         "label": "Circle"
+        },
+        {
+         "emoji": "🟥",
+         "label": "Square"
+        }
+       ],
+       "answer": 1,
+       "explain": "The circle is round!",
+       "conceptKey": "math.shapes.circle"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which one is a triangle?",
+       "choices": [
+        {
+         "emoji": "🟥",
+         "label": "Square"
+        },
+        {
+         "emoji": "🔵",
+         "label": "Circle"
+        },
+        {
+         "emoji": "🔺",
+         "label": "Triangle"
+        }
+       ],
+       "answer": 2,
+       "explain": "A triangle has 3 sides!",
+       "conceptKey": "math.shapes.triangle"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

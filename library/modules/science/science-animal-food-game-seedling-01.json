@@ -1,0 +1,81 @@
+{
+ "schemaVersion": 1,
+ "id": "science-animal-food-game-seedling-01",
+ "format": "game",
+ "title": "Snack Time for Animals",
+ "subject": "science",
+ "topic": "animal-food",
+ "band": "seedling",
+ "emoji": "🐰",
+ "pappySays": "The animals are hungry! Help each one find a snack.",
+ "concepts": [
+  {
+   "key": "science.animal-food.bunny",
+   "summary": "Bunnies eat crunchy veggies like carrots"
+  },
+  {
+   "key": "science.animal-food.bee",
+   "summary": "Bees get food from flowers"
+  },
+  {
+   "key": "science.animal-food.cow",
+   "summary": "Cows eat grass"
+  },
+  {
+   "key": "science.animal-food.monkey",
+   "summary": "Monkeys like bananas"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "match",
+   "prompt": "Tap an animal, then tap its snack!",
+   "pairs": [
+    {
+     "left": {
+      "emoji": "🐰",
+      "label": "Bunny"
+     },
+     "right": {
+      "emoji": "🥕",
+      "label": "Carrot"
+     },
+     "conceptKey": "science.animal-food.bunny"
+    },
+    {
+     "left": {
+      "emoji": "🐝",
+      "label": "Bee"
+     },
+     "right": {
+      "emoji": "🌼",
+      "label": "Flower"
+     },
+     "conceptKey": "science.animal-food.bee"
+    },
+    {
+     "left": {
+      "emoji": "🐄",
+      "label": "Cow"
+     },
+     "right": {
+      "emoji": "🌿",
+      "label": "Grass"
+     },
+     "conceptKey": "science.animal-food.cow"
+    },
+    {
+     "left": {
+      "emoji": "🐒",
+      "label": "Monkey"
+     },
+     "right": {
+      "emoji": "🍌",
+      "label": "Banana"
+     },
+     "conceptKey": "science.animal-food.monkey"
+    }
+   ]
+  }
+ }
+}

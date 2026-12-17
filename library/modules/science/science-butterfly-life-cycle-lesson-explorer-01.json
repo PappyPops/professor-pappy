@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "id": "science-butterfly-life-cycle-lesson-explorer-01",
+ "format": "lesson",
+ "title": "From Egg to Butterfly",
+ "subject": "science",
+ "topic": "butterfly-life-cycle",
+ "band": "explorer",
+ "emoji": "🦋",
+ "pappySays": "A butterfly changes its whole body as it grows. That change is called metamorphosis. Big word!",
+ "concepts": [
+  {
+   "key": "science.life-cycle.butterfly-stages",
+   "summary": "Butterfly stages: egg, caterpillar, chrysalis, butterfly"
+  },
+  {
+   "key": "science.life-cycle.metamorphosis",
+   "summary": "Metamorphosis means a big change in body shape while growing"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "1. Egg",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🥚",
+      "caption": "A butterfly lays a tiny egg on a leaf."
+     }
+    ]
+   },
+   {
+    "heading": "2. Caterpillar",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🐛",
+      "caption": "A caterpillar hatches and eats and eats!"
+     },
+     {
+      "kind": "text",
+      "text": "It grows so fast it sheds its skin several times."
+     }
+    ]
+   },
+   {
+    "heading": "3. Chrysalis",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "The caterpillar makes a hard case called a chrysalis. Inside, its body changes completely."
+     },
+     {
+      "kind": "vocab",
+      "word": "Chrysalis",
+      "meaning": "the hard case where a caterpillar turns into a butterfly"
+     }
+    ]
+   },
+   {
+    "heading": "4. Butterfly",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🦋",
+      "caption": "Out comes a butterfly with brand-new wings!"
+     },
+     {
+      "kind": "funFact",
+      "text": "Butterflies taste with their feet!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "What comes right after the egg?",
+       "choices": [
+        {
+         "emoji": "🦋",
+         "label": "Butterfly"
+        },
+        {
+         "emoji": "🐛",
+         "label": "Caterpillar"
+        },
+        {
+         "emoji": "🌸",
+         "label": "Flower"
+        }
+       ],
+       "answer": 1,
+       "explain": "A caterpillar hatches from the egg!",
+       "conceptKey": "science.life-cycle.butterfly-stages"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "What do we call the hard case where the change happens?",
+       "choices": [
+        "A nest",
+        "A chrysalis",
+        "A cocoon of leaves"
+       ],
+       "answer": 1,
+       "explain": "It's called a chrysalis!",
+       "conceptKey": "science.life-cycle.butterfly-stages"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
