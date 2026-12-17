@@ -27,6 +27,12 @@ export function bandFor(birthDate: string, override?: Band | null, today = new D
   return band;
 }
 
+/** The band below (review material), or null for the youngest. */
+export function prevBand(band: Band): Band | null {
+  const i = BANDS.findIndex((b) => b.id === band);
+  return i > 0 ? BANDS[i - 1].id : null;
+}
+
 /** The next band up, used when "stretch" is on to mix in harder content. */
 export function nextBand(band: Band): Band {
   const i = BANDS.findIndex((b) => b.id === band);

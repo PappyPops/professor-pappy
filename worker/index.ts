@@ -32,6 +32,7 @@ type Child = {
   avatar: string | null;
   band_override: string | null;
   stretch: number;
+  read_aloud: number | null;
 };
 
 const FAMILY = "fam_harmon";
@@ -56,6 +57,7 @@ const childOut = (c: Child) => ({
   avatar: c.avatar,
   bandOverride: c.band_override,
   stretch: !!c.stretch,
+  readAloud: c.read_aloud === null || c.read_aloud === undefined ? null : !!c.read_aloud,
 });
 
 /** A local date (YYYY-MM-DD) from the tablet, accepted only if within a day of UTC now. */
@@ -339,6 +341,23 @@ async function pappyUseDevice(req: Request, env: Env) {
   return json({ ok: true }, 200, { "set-cookie": await bindTablet(env, String(childId)) });
 }
 
+const BANDS = ["seedling", "sprout", "explorer", "adventurer", "scholar"];
+
+/** Pappy changes a girl's level, stretch, or read-aloud from the dashboard. */
+async function pappyChild(req: Request, env: Env) {
+  if (!(await isPappy(req, env))) return bad("pin_required", 401);
+  const b = await body<{ id: string; bandOverride: string | null; stretch: boolean; readAloud: boolean | null }>(req);
+  const band = b.bandOverride && BANDS.includes(b.bandOverride) ? b.bandOverride : null;
+  const read = b.readAloud === null || b.readAloud === undefined ? null : b.readAloud ? 1 : 0;
+  const r = await env.DB.prepare(
+    `UPDATE child SET band_override = ?, stretch = ?, read_aloud = ? WHERE id = ? AND family_id = ?`,
+  )
+    .bind(band, b.stretch ? 1 : 0, read, clip(b.id, 40), FAMILY)
+    .run();
+  if (!r.meta.changes) return bad("no_such_child", 404);
+  return json({ ok: true });
+}
+
 /** Mark a question answered or redirected (and optionally which module answers it). */
 async function pappyRequest(req: Request, env: Env) {
   if (!(await isPappy(req, env))) return bad("pin_required", 401);
@@ -376,6 +395,7 @@ export default {
       if (pathname === "/api/pappy/overview" && m === "GET") return await pappyOverview(request, env);
       if (pathname === "/api/pappy/device" && m === "POST") return await pappyUseDevice(request, env);
       if (pathname === "/api/pappy/request" && m === "POST") return await pappyRequest(request, env);
+      if (pathname === "/api/pappy/child" && m === "POST") return await pappyChild(request, env);
 
       return bad("not_found", 404);
     } catch (err) {

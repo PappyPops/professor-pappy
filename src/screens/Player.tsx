@@ -2,10 +2,12 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import PappyOwl from "../components/PappyOwl";
 import { BigButton, Loading, PappySays, SpeakButton, TopBar, go } from "../components/ui";
 import { api, loadModule } from "../lib/api";
-import { speak, stopSpeaking } from "../lib/speech";
+import { say, speak, stopSpeaking } from "../lib/speech";
+import { CHEERS, P, named, slideParts } from "../lib/lines.js";
 import {
   choiceEmoji,
   choiceLabel,
+  labelShown,
   type Block,
   type Choice,
   type Game,
@@ -15,7 +17,6 @@ import {
 } from "../lib/types";
 import type { Learner } from "../App";
 
-const CHEERS = ["Great job!", "You got it!", "Hooray!", "Super smart!", "Way to go!", "Yes! Nice work!"];
 const cheer = () => CHEERS[Math.floor(Math.random() * CHEERS.length)];
 
 function shuffle<T>(a: T[]): T[] {
@@ -45,7 +46,7 @@ export default function Player({ child, moduleId }: { child: Learner; moduleId?:
 
   useEffect(() => {
     if (mod && stage === "intro") {
-      const t = setTimeout(() => speak(`${mod.title}. ${mod.pappySays}`), 300);
+      const t = setTimeout(() => say([mod.title, mod.pappySays]), 300);
       return () => clearTimeout(t);
     }
   }, [mod, stage]);
@@ -72,7 +73,7 @@ export default function Player({ child, moduleId }: { child: Learner; moduleId?:
   if (failed)
     return (
       <main className="h-full grid place-items-center gap-6 p-8 text-center">
-        <PappySays text="Oops! I couldn't find that one. Let's go back home." />
+        <PappySays text={P.notFound} />
         <BigButton onClick={() => go("/")}>Home</BigButton>
       </main>
     );
@@ -115,21 +116,6 @@ export default function Player({ child, moduleId }: { child: Learner; moduleId?:
 
 /* ================= lesson ================= */
 
-function slideSpeech(s: Slide): string {
-  if (s.say) return s.say;
-  const parts: string[] = [];
-  if (s.heading) parts.push(s.heading);
-  for (const b of s.blocks) {
-    if (b.kind === "text") parts.push(b.text);
-    if (b.kind === "picture" && b.caption) parts.push(b.caption);
-    if (b.kind === "count" && b.caption) parts.push(b.caption);
-    if (b.kind === "funFact") parts.push(`Fun fact! ${b.text}`);
-    if (b.kind === "vocab") parts.push(`${b.word}. ${b.meaning}`);
-    if (b.kind === "tryThis") parts.push(`Try this! ${b.text}`);
-  }
-  return parts.join(" ");
-}
-
 function Lesson({ slides, little, onDone }: { slides: Slide[]; little: boolean; onDone: (s: Score) => void }) {
   const [i, setI] = useState(0);
   const [answered, setAnswered] = useState<Record<number, boolean>>({});
@@ -139,11 +125,9 @@ function Lesson({ slides, little, onDone }: { slides: Slide[]; little: boolean; 
   const canNext = !check || answered[i];
 
   useEffect(() => {
-    if (little) {
-      const t = setTimeout(() => speak(slideSpeech(slide)), 250);
-      return () => clearTimeout(t);
-    }
-  }, [i, little, slide]);
+    const t = setTimeout(() => say(slideParts(slide)), 250);
+    return () => clearTimeout(t);
+  }, [i, slide]);
 
   const next = () => {
     if (i < slides.length - 1) setI(i + 1);
@@ -156,7 +140,7 @@ function Lesson({ slides, little, onDone }: { slides: Slide[]; little: boolean; 
         {slide.heading && (
           <h2 className="flex items-center gap-4 font-extrabold text-[length:var(--text-title)] text-ink">
             {slide.heading}
-            <SpeakButton text={slideSpeech(slide)} />
+            <SpeakButton text={slideParts(slide)} />
           </h2>
         )}
         {slide.blocks.map((b, k) => (
@@ -283,25 +267,25 @@ function QuestionView({
   const [revealed, setRevealed] = useState(false);
 
   useEffect(() => {
-    if (speakPrompt && little) {
-      const t = setTimeout(() => speak(q.prompt), 300);
+    if (speakPrompt) {
+      const t = setTimeout(() => say(q.prompt), 300);
       return () => clearTimeout(t);
     }
-  }, [q, little, speakPrompt]);
+  }, [q, speakPrompt]);
 
   const pick = (k: number) => {
     if (solved || revealed) return;
     if (k === correctIdx) {
       setSolved(true);
-      speak(`${cheer()} ${q.explain}`);
+      say([cheer(), q.explain]);
       onAnswered(wrong.length === 0, q.conceptKey);
     } else if (retry) {
       setWrong((w) => [...w, k]);
-      speak("Hmm, not quite. Try again!");
+      say(P.tryAgain);
     } else {
       setWrong((w) => [...w, k]);
       setRevealed(true);
-      speak(`Good try! The answer is ${choiceLabel(choices[correctIdx])}. ${q.explain}`);
+      say([P.goodTry, q.explain]);
       onAnswered(false, q.conceptKey);
     }
   };
@@ -343,7 +327,9 @@ function QuestionView({
                   {emoji}
                 </span>
               )}
-              <span className="text-[length:var(--text-body)] font-extrabold">{choiceLabel(c)}</span>
+              {labelShown(c) && (
+                <span className="text-[length:var(--text-body)] font-extrabold">{choiceLabel(c)}</span>
+              )}
             </button>
           );
         })}
@@ -437,7 +423,7 @@ function Tile({
           {emoji}
         </span>
       )}
-      <span className="text-[length:var(--text-body)] font-extrabold">{choiceLabel(c)}</span>
+      {labelShown(c) && <span className="text-[length:var(--text-body)] font-extrabold">{choiceLabel(c)}</span>}
     </button>
   );
 }
@@ -457,15 +443,15 @@ function MatchGame({
   const [matched, setMatched] = useState<Set<number>>(new Set());
   const [oops, setOops] = useState<number | null>(null);
   const missed = useRef(new Set<string>());
-  const prompt = game.prompt ?? "Match each one to its partner!";
+  const prompt = game.prompt ?? P.matchDefault;
 
   useEffect(() => {
-    if (little) speak(prompt);
-  }, [little, prompt]);
+    say(prompt);
+  }, [prompt]);
 
   const tapRight = (k: number) => {
     if (picked === null) {
-      speak("First tap one on the left!");
+      say(P.tapLeftFirst);
       return;
     }
     if (k === picked) {
@@ -473,7 +459,7 @@ function MatchGame({
       setMatched(m);
       setPicked(null);
       if (m.size === game.pairs.length) {
-        speak("You matched them all!");
+        say(P.matchedAll);
         setTimeout(
           () =>
             onDone({
@@ -483,11 +469,11 @@ function MatchGame({
             }),
           1200,
         );
-      } else speak(cheer());
+      } else say(cheer());
     } else {
       missed.current.add(game.pairs[picked].conceptKey);
       setOops(k);
-      speak("Oops! Try another one.");
+      say(P.oopsAnother);
       setTimeout(() => setOops(null), 600);
     }
   };
@@ -507,7 +493,7 @@ function MatchGame({
               state={matched.has(k) ? "matched" : picked === k ? "picked" : "idle"}
               onClick={() => {
                 setPicked(k);
-                speak(choiceLabel(p.left));
+                if (labelShown(p.left)) say(choiceLabel(p.left));
               }}
             />
           ))}
@@ -546,7 +532,7 @@ function SortGame({
 
   useEffect(() => {
     if (!item) return;
-    const t = setTimeout(() => speak(i === 0 ? `${game.prompt} ${item.label}!` : item.label), 250);
+    const t = setTimeout(() => say(i === 0 ? `${game.prompt} ${item.label}!` : item.label), 250);
     return () => clearTimeout(t);
   }, [i, item, game.prompt]);
 
@@ -555,20 +541,20 @@ function SortGame({
     if (b === item.bucket) {
       setPlaced((p) => p.map((arr, k) => (k === b ? [...arr, i] : arr)));
       if (i === items.length - 1) {
-        speak("All sorted! Great job!");
+        say(P.allSorted);
         setTimeout(
           () => onDone({ score: items.length - missed.current.size, max: items.length, missed: [...missed.current] }),
           1200,
         );
         setI(i + 1);
       } else {
-        speak(cheer());
+        say(cheer());
         setTimeout(() => setI(i + 1), 700);
       }
     } else {
       missed.current.add(item.conceptKey);
       setOops(b);
-      speak("Hmm, try another one!");
+      say(P.sortTryAnother);
       setTimeout(() => setOops(null), 600);
     }
   };
@@ -627,12 +613,10 @@ function Finish({ child, mod, result }: { child: Learner; mod: Module; result: S
   // Little ones just get stars and cheers; scores are for Pappy's Dashboard.
   const little = child.band === "seedling" || child.band === "sprout";
   const stars = perfect ? 2 : 1;
-  const line = perfect
-    ? `Wow, ${child.name}! You got every one right! You earned two stars!`
-    : `Great work, ${child.name}! You earned a star!`;
+  const line = perfect ? named.finishPerfect(child.name) : named.finishStar(child.name);
 
   useEffect(() => {
-    const t = setTimeout(() => speak(line), 300);
+    const t = setTimeout(() => say(line), 300);
     return () => clearTimeout(t);
   }, [line]);
 

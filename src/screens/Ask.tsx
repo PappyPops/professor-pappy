@@ -2,27 +2,13 @@ import { useEffect, useState } from "react";
 import PappyOwl from "../components/PappyOwl";
 import { BigButton, Loading, PappySays, TopBar, go } from "../components/ui";
 import { api, ApiError, type AskRow } from "../lib/api";
-import { canListen, listenOnce, speak, stopSpeaking } from "../lib/speech";
+import { canListen, listenOnce, say, stopSpeaking } from "../lib/speech";
+import { P, PICTURE_TOPICS, THANKS, named, topicQuestion } from "../lib/lines.js";
+
+export { THANKS };
+const PICTURES = PICTURE_TOPICS;
 import type { Learner } from "../App";
 
-/** Pappy-approved wording (Dec 9, 2026). */
-export const THANKS =
-  "What a great question! You can ask me one question each day. I'm going to research this and get back to you tomorrow. Thank you for being so curious!";
-
-const PICTURES: { emoji: string; label: string }[] = [
-  { emoji: "🦖", label: "Dinosaurs" },
-  { emoji: "🚀", label: "Space" },
-  { emoji: "🐛", label: "Bugs" },
-  { emoji: "🚒", label: "Fire trucks" },
-  { emoji: "🌦️", label: "Weather" },
-  { emoji: "🐠", label: "The ocean" },
-  { emoji: "🐾", label: "Animals" },
-  { emoji: "🌸", label: "Flowers" },
-  { emoji: "🌋", label: "Volcanoes" },
-  { emoji: "🎵", label: "Music" },
-  { emoji: "🏰", label: "Castles" },
-  { emoji: "🍎", label: "Food" },
-];
 
 const FORMATS = [
   { id: "lesson", emoji: "📚", label: "Show me!" },
@@ -55,13 +41,10 @@ export default function Ask({ child }: { child: Learner }) {
   }, []);
 
   useEffect(() => {
-    if (stage === "pick") speak(`What do you want to learn about, ${child.name}? Tap a picture${canListen() ? ", or tap the microphone and tell me" : ""}!`);
-    if (stage === "format") speak(`${text}! How should I teach you?`);
-    if (stage === "thanks") speak(THANKS);
-    if (stage === "tomorrow")
-      speak(
-        `You already asked me a question today${today ? `: ${today.text}` : ""}. I'm working on it! See you tomorrow!`,
-      );
+    if (stage === "pick") say(canListen() ? named.askPick(child.name) : named.askPickNoMic(child.name));
+    if (stage === "format") say([text, P.howTeach]);
+    if (stage === "thanks") say(THANKS);
+    if (stage === "tomorrow") say(P.alreadyAsked);
   }, [stage]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const listen = async () => {
@@ -73,7 +56,7 @@ export default function Ask({ child }: { child: Learner }) {
       setText(heard.charAt(0).toUpperCase() + heard.slice(1));
       setKind("spoken");
       setStage("format");
-    } else speak("I didn't hear you. Try again, or tap a picture!");
+    } else say(P.didntHear);
   };
 
   const send = async (format: string) => {
@@ -95,7 +78,7 @@ export default function Ask({ child }: { child: Learner }) {
       {stage === "pick" && (
         <div className="flex-1 grid grid-cols-[1fr_1.4fr] gap-8 px-8 pb-8">
           <div className="flex flex-col items-center justify-center gap-6">
-            <PappySays text="What do you want to learn about?" size={110} />
+            <PappySays text={P.whatToLearn} size={110} />
             {canListen() && (
               <button
                 type="button"
@@ -143,7 +126,7 @@ export default function Ask({ child }: { child: Learner }) {
                 key={p.label}
                 type="button"
                 onClick={() => {
-                  setText(`Tell me about ${p.label.toLowerCase()}`);
+                  setText(topicQuestion(p.label));
                   setKind("picture");
                   setStage("format");
                 }}
@@ -164,7 +147,7 @@ export default function Ask({ child }: { child: Learner }) {
           <p className="rounded-[var(--radius)] bg-white px-8 py-4 text-[length:var(--text-title)] font-extrabold text-ink shadow">
             “{text}”
           </p>
-          <PappySays text="How should I teach you?" size={100} />
+          <PappySays text={P.howTeach} size={100} />
           <div className="flex gap-6">
             {FORMATS.map((f) => (
               <button

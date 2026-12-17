@@ -1,0 +1,82 @@
+{
+ "schemaVersion": 1,
+ "id": "reading-cvc-words-game-explorer-01",
+ "format": "game",
+ "title": "Read It, Match It",
+ "subject": "reading",
+ "topic": "cvc-words",
+ "band": "explorer",
+ "emoji": "📝",
+ "pappySays": "Sound out each word, then find its picture. Sun: sss, uh, nnn. Sun!",
+ "concepts": [
+  {
+   "key": "reading.cvc.short-u",
+   "summary": "Reads short-u words (sun, cup)"
+  },
+  {
+   "key": "reading.cvc.short-i",
+   "summary": "Reads short-i words (pig)"
+  },
+  {
+   "key": "reading.cvc.short-e",
+   "summary": "Reads short-e words (bed)"
+  },
+  {
+   "key": "reading.cvc.short-a",
+   "summary": "Reads short-a words (hat)"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "match",
+   "prompt": "Read the word, then tap its picture!",
+   "pairs": [
+    {
+     "left": "sun",
+     "right": {
+      "emoji": "☀️",
+      "label": "sun",
+      "hideLabel": true
+     },
+     "conceptKey": "reading.cvc.short-u"
+    },
+    {
+     "left": "pig",
+     "right": {
+      "emoji": "🐷",
+      "label": "pig",
+      "hideLabel": true
+     },
+     "conceptKey": "reading.cvc.short-i"
+    },
+    {
+     "left": "bed",
+     "right": {
+      "emoji": "🛏️",
+      "label": "bed",
+      "hideLabel": true
+     },
+     "conceptKey": "reading.cvc.short-e"
+    },
+    {
+     "left": "cup",
+     "right": {
+      "emoji": "☕",
+      "label": "cup",
+      "hideLabel": true
+     },
+     "conceptKey": "reading.cvc.short-u"
+    },
+    {
+     "left": "hat",
+     "right": {
+      "emoji": "🎩",
+      "label": "hat",
+      "hideLabel": true
+     },
+     "conceptKey": "reading.cvc.short-a"
+    }
+   ]
+  }
+ }
+}

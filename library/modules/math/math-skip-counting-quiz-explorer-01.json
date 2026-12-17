@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "id": "math-skip-counting-quiz-explorer-01",
+ "format": "quiz",
+ "title": "Skip Counting by 2s, 5s and 10s",
+ "subject": "math",
+ "topic": "skip-counting",
+ "band": "explorer",
+ "emoji": "🦘",
+ "pappySays": "Skip counting is counting by jumps, like a kangaroo! What number comes next?",
+ "concepts": [
+  {
+   "key": "math.skip-count.by-2",
+   "summary": "Counts by 2s"
+  },
+  {
+   "key": "math.skip-count.by-5",
+   "summary": "Counts by 5s"
+  },
+  {
+   "key": "math.skip-count.by-10",
+   "summary": "Counts by 10s to 100"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "2, 4, 6, ?",
+    "choices": [
+     "7",
+     "8",
+     "10"
+    ],
+    "answer": 1,
+    "explain": "Jump by 2s: 2, 4, 6, 8!",
+    "conceptKey": "math.skip-count.by-2"
+   },
+   {
+    "type": "mcq",
+    "prompt": "5, 10, 15, ?",
+    "choices": [
+     "20",
+     "16",
+     "25"
+    ],
+    "answer": 0,
+    "explain": "Jump by 5s: 5, 10, 15, 20!",
+    "conceptKey": "math.skip-count.by-5"
+   },
+   {
+    "type": "mcq",
+    "prompt": "10, 20, 30, ?",
+    "choices": [
+     "31",
+     "40",
+     "50"
+    ],
+    "answer": 1,
+    "explain": "Jump by 10s: 10, 20, 30, 40!",
+    "conceptKey": "math.skip-count.by-10"
+   },
+   {
+    "type": "mcq",
+    "prompt": "How many fingers on 2 hands? Count by 5s!",
+    "choices": [
+     "5",
+     "10",
+     "15"
+    ],
+    "answer": 1,
+    "explain": "5, 10. Ten fingers!",
+    "conceptKey": "math.skip-count.by-5",
+    "picture": "🖐️🖐️"
+   },
+   {
+    "type": "mcq",
+    "prompt": "60, 70, 80, 90, ?",
+    "choices": [
+     "100",
+     "91",
+     "99"
+    ],
+    "answer": 0,
+    "explain": "Ninety, then one hundred!",
+    "conceptKey": "math.skip-count.by-10"
+   }
+  ]
+ }
+}

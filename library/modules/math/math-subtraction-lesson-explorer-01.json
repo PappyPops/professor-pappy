@@ -1,0 +1,122 @@
+{
+ "schemaVersion": 1,
+ "id": "math-subtraction-lesson-explorer-01",
+ "format": "lesson",
+ "title": "Take Away: Subtraction",
+ "subject": "math",
+ "topic": "subtraction-within-10",
+ "band": "explorer",
+ "emoji": "➖",
+ "pappySays": "Subtracting means taking some away. Then we count how many are left.",
+ "concepts": [
+  {
+   "key": "math.subtraction.meaning",
+   "summary": "Subtraction means taking away"
+  },
+  {
+   "key": "math.subtraction.within-10",
+   "summary": "Subtracts within 10"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "5 birds",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🐦",
+      "n": 5,
+      "caption": "5 birds sit on a fence."
+     },
+     {
+      "kind": "text",
+      "text": "2 birds fly away. How many are left?"
+     }
+    ]
+   },
+   {
+    "heading": "3 are left!",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🐦",
+      "n": 3
+     },
+     {
+      "kind": "text",
+      "text": "5 − 2 = 3. The − sign means take away."
+     }
+    ],
+    "say": "3 are left! 5 minus 2 equals 3. The minus sign means take away."
+   },
+   {
+    "heading": "Cookies",
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🍪",
+      "n": 8,
+      "caption": "There are 8 cookies."
+     },
+     {
+      "kind": "text",
+      "text": "Pappy eats 3. Yum! 8 − 3 = 5 cookies left."
+     }
+    ],
+    "say": "Cookies! There are 8 cookies. Pappy eats 3. Yum! 8 minus 3 equals 5 cookies left."
+   },
+   {
+    "blocks": [
+     {
+      "kind": "count",
+      "emoji": "🎈",
+      "n": 6
+     },
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "6 balloons. 1 pops! How many are left?",
+       "choices": [
+        "5",
+        "6",
+        "7"
+       ],
+       "answer": 0,
+       "explain": "6 − 1 = 5 balloons.",
+       "conceptKey": "math.subtraction.within-10"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "What is 9 − 4?",
+       "choices": [
+        "4",
+        "5",
+        "6"
+       ],
+       "answer": 1,
+       "explain": "9 − 4 = 5. Count back 4 from 9: 8, 7, 6, 5.",
+       "conceptKey": "math.subtraction.within-10"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Put 7 toys in a row. Hide 2. How many can you still see?"
+     }
+    ]
+   }
+  ]
+ }
+}

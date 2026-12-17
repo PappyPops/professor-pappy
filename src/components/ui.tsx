@@ -43,7 +43,7 @@ export function BigButton({
 }
 
 /** A round "hear it" speaker button that reads text aloud. */
-export function SpeakButton({ text, size = 56 }: { text: string; size?: number }) {
+export function SpeakButton({ text, size = 56 }: { text: string | string[]; size?: number }) {
   return (
     <button
       type="button"

@@ -1,0 +1,99 @@
+{
+ "schemaVersion": 1,
+ "id": "science-planets-quiz-explorer-01",
+ "format": "quiz",
+ "title": "Planet Quiz",
+ "subject": "science",
+ "topic": "solar-system",
+ "band": "explorer",
+ "emoji": "🪐",
+ "pappySays": "Blast off! Let's see what you know about the planets.",
+ "concepts": [
+  {
+   "key": "science.space.mercury-closest",
+   "summary": "Mercury is the planet closest to the Sun"
+  },
+  {
+   "key": "science.space.jupiter-biggest",
+   "summary": "Jupiter is the biggest planet"
+  },
+  {
+   "key": "science.space.mars-red",
+   "summary": "Mars is called the red planet"
+  },
+  {
+   "key": "science.space.saturn-rings",
+   "summary": "Saturn has big, bright rings"
+  },
+  {
+   "key": "science.space.earth-third",
+   "summary": "Earth is the third planet from the Sun"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "Which planet is the biggest?",
+    "choices": [
+     "Earth",
+     "Jupiter",
+     "Mars"
+    ],
+    "answer": 1,
+    "explain": "Jupiter is the biggest planet. More than 1,000 Earths could fit inside!",
+    "conceptKey": "science.space.jupiter-biggest"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which planet is called the red planet?",
+    "choices": [
+     "Mars",
+     "Venus",
+     "Neptune"
+    ],
+    "answer": 0,
+    "explain": "Mars looks red because of its rusty dirt.",
+    "conceptKey": "science.space.mars-red"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which planet has big, bright rings?",
+    "choices": [
+     "Mercury",
+     "Earth",
+     "Saturn"
+    ],
+    "answer": 2,
+    "explain": "Saturn's rings are made of ice and rock.",
+    "conceptKey": "science.space.saturn-rings",
+    "picture": "🪐"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Which planet is closest to the Sun?",
+    "choices": [
+     "Mercury",
+     "Jupiter",
+     "Earth"
+    ],
+    "answer": 0,
+    "explain": "Mercury is closest to the Sun.",
+    "conceptKey": "science.space.mercury-closest"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Earth is which planet from the Sun?",
+    "choices": [
+     "First",
+     "Third",
+     "Eighth"
+    ],
+    "answer": 1,
+    "explain": "Earth is third: Mercury, Venus, then Earth.",
+    "conceptKey": "science.space.earth-third",
+    "picture": "🌍"
+   }
+  ]
+ }
+}

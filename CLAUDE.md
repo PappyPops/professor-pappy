@@ -25,9 +25,20 @@ https://claude.ai/artifact/R8YZ2xCReguEgGBeLh6rNU
 
 ## Lessons
 - Source modules: `library/modules/<subject>/<id>.json` (rules in `library/README.md`, types in `src/lib/types.ts`).
-- Children: Selah `kid_selah` (Seedling), Adaya `kid_adaya` (Sprout + Explorer stretch).
+- Children: Selah `kid_selah` (Seedling, read-aloud on), Adaya `kid_adaya` (set to Explorer, read-aloud off —
+  she's ahead; write her new lessons at Explorer level in short, readable sentences).
+- A child sees her level + the level below (review) + the next level if Stretch is on.
 - Pappy pastes "Copy for Claude" text from the dashboard: write one module per waiting question with
   `forRequest` = its id and `forChild`, build (`npm run build` must pass), commit, push.
+
+## Voice
+- Professor Pappy's voice is pre-recorded with Piper (free, offline), voice `en_US-john-medium`, pace 1.02
+  (Pappy picked John, "slightly faster"). Files: `public/voice/<key>.ogg` + `manifest.json` (committed).
+- Every spoken line comes from `src/lib/lines.js` (app phrases) or library modules. After adding or editing
+  lessons, re-record: `node scripts/voice-lines.mjs > /tmp/lines.json && python3 scripts/voice.py /tmp/lines.json --voice-dir ~/voices`
+  (needs `pip install piper-tts` and the voice model from huggingface rhasspy/piper-voices en/en_US/john/medium).
+  Unrecorded text falls back to the tablet's built-in voice.
+- Selah is pronounced SAY-lah (`pronounce()` in lines.js). Read-aloud is per child (dashboard); Adaya's is off.
 
 ## Commands
 - `npm run dev` · `npm run build` · `npm run typecheck`

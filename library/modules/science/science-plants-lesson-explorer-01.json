@@ -1,0 +1,136 @@
+{
+ "schemaVersion": 1,
+ "id": "science-plants-lesson-explorer-01",
+ "format": "lesson",
+ "title": "How a Plant Works",
+ "subject": "science",
+ "topic": "plant-parts",
+ "band": "explorer",
+ "emoji": "🌻",
+ "pappySays": "A plant is like a little food factory! Every part has a job.",
+ "concepts": [
+  {
+   "key": "science.plants.roots",
+   "summary": "Roots hold the plant and drink water from the soil"
+  },
+  {
+   "key": "science.plants.stem",
+   "summary": "The stem carries water up the plant"
+  },
+  {
+   "key": "science.plants.leaves",
+   "summary": "Leaves use sunlight to make food"
+  },
+  {
+   "key": "science.plants.needs",
+   "summary": "Plants need sunlight, water and air"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Roots",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Roots grow down in the dirt. They hold the plant tight. They drink up water."
+     }
+    ]
+   },
+   {
+    "heading": "Stem",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌱"
+     },
+     {
+      "kind": "text",
+      "text": "The stem is like a straw. It carries water up to the leaves."
+     }
+    ]
+   },
+   {
+    "heading": "Leaves",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🍃"
+     },
+     {
+      "kind": "text",
+      "text": "Leaves catch sunlight. They use it to make food for the plant!"
+     }
+    ]
+   },
+   {
+    "heading": "Flowers",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌸"
+     },
+     {
+      "kind": "text",
+      "text": "Flowers make seeds. Seeds grow into new plants."
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which part drinks water from the dirt?",
+       "choices": [
+        "Roots",
+        "Leaves",
+        "Flower"
+       ],
+       "answer": 0,
+       "explain": "Roots drink water from the soil.",
+       "conceptKey": "science.plants.roots"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "What do leaves use to make food?",
+       "choices": [
+        {
+         "emoji": "☀️",
+         "label": "Sunlight"
+        },
+        {
+         "emoji": "🌙",
+         "label": "Moonlight"
+        },
+        {
+         "emoji": "🍕",
+         "label": "Pizza"
+        }
+       ],
+       "answer": 0,
+       "explain": "Leaves use sunlight to make food!",
+       "conceptKey": "science.plants.leaves"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Put a celery stalk in a cup of colored water. Check it tomorrow. The stem carries the color up!"
+     }
+    ]
+   }
+  ]
+ }
+}

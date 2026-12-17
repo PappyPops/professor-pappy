@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import PappyOwl from "../components/PappyOwl";
 import { go } from "../components/ui";
 import { api, ApiError, libraryIndex, localDate, type PappyChild } from "../lib/api";
-import { ageInYears, bandFor, BANDS, nextBand } from "../lib/bands";
+import { ageInYears, bandFor, BANDS, nextBand, prevBand, type Band } from "../lib/bands";
 import { SUBJECTS, type ModuleSummary } from "../lib/types";
 
 /** Pappy's Dashboard: PIN, then each girl's progress and questions. */
@@ -172,6 +172,8 @@ function ChildPanel({
         </button>
       </div>
 
+      <Settings k={k} onChanged={onChanged} />
+
       <div className="mt-4 grid grid-cols-4 gap-3 text-center">
         <Stat n={k.stars} label="stars ⭐" />
         <Stat n={doneToday} label="today" />
@@ -251,6 +253,81 @@ function ChildPanel({
         </>
       )}
     </section>
+  );
+}
+
+/** Level, stretch and read-aloud for one girl. Saves as soon as Pappy changes it. */
+function Settings({ k, onChanged }: { k: PappyChild; onChanged: () => void }) {
+  const [saving, setSaving] = useState(false);
+  const autoBand = bandFor(k.birthDate, null);
+  const band = bandFor(k.birthDate, k.bandOverride);
+  const save = async (s: Partial<{ bandOverride: string | null; stretch: boolean; readAloud: boolean | null }>) => {
+    setSaving(true);
+    await api
+      .pappyChild(k.id, {
+        bandOverride: "bandOverride" in s ? (s.bandOverride ?? null) : k.bandOverride,
+        stretch: s.stretch ?? k.stretch,
+        readAloud: "readAloud" in s ? (s.readAloud ?? null) : k.readAloud,
+      })
+      .catch(() => {});
+    setSaving(false);
+    onChanged();
+  };
+  const label = (b: Band | null) => BANDS.find((x) => x.id === b)?.label ?? "";
+  const ages: Record<Band, string> = { seedling: "3–4", sprout: "5–6", explorer: "7–9", adventurer: "10–12", scholar: "13+" };
+  const below = prevBand(band);
+  const sel = "rounded-xl border-2 border-ink/15 bg-white px-3 py-2 text-lg font-semibold";
+
+  return (
+    <div className="mt-4 rounded-2xl bg-cream p-4">
+      <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+        <label className="flex items-center gap-2 font-bold text-ink">
+          Level
+          <select
+            className={sel}
+            value={k.bandOverride ?? ""}
+            disabled={saving}
+            onChange={(e) => save({ bandOverride: e.target.value || null })}
+          >
+            <option value="">Auto by age ({label(autoBand)})</option>
+            {BANDS.map((b) => (
+              <option key={b.id} value={b.id}>
+                {b.label} (ages {ages[b.id]})
+              </option>
+            ))}
+          </select>
+        </label>
+        <label className="flex items-center gap-2 font-bold text-ink">
+          <input
+            type="checkbox"
+            className="h-6 w-6 accent-pappy"
+            checked={k.stretch}
+            disabled={saving || band === "scholar"}
+            onChange={(e) => save({ stretch: e.target.checked })}
+          />
+          Stretch
+        </label>
+        <label className="flex items-center gap-2 font-bold text-ink">
+          Read aloud
+          <select
+            className={sel}
+            value={k.readAloud === null ? "" : k.readAloud ? "on" : "off"}
+            disabled={saving}
+            onChange={(e) => save({ readAloud: e.target.value === "" ? null : e.target.value === "on" })}
+          >
+            <option value="">Auto (on for ages 3–6)</option>
+            <option value="on">On</option>
+            <option value="off">Off (tap 🔊 to hear)</option>
+          </select>
+        </label>
+      </div>
+      <p className="mt-2 text-sm text-ink-soft">
+        She sees {label(band)} lessons
+        {below ? `, ${label(below)} ones as review` : ""}
+        {k.stretch && band !== "scholar" ? `, and ${label(nextBand(band))} ones as a stretch` : ""}. Changes show on her
+        tablet the next time she opens the app.
+      </p>
+    </div>
   );
 }
 

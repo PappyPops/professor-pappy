@@ -1,0 +1,89 @@
+{
+ "schemaVersion": 1,
+ "id": "math-add-within-10-quiz-explorer-01",
+ "format": "quiz",
+ "title": "Adding Up to 10",
+ "subject": "math",
+ "topic": "adding-within-10",
+ "band": "explorer",
+ "emoji": "🧮",
+ "pappySays": "Let's add! Tip: start with the bigger number and count up from there.",
+ "concepts": [
+  {
+   "key": "math.addition.within-10",
+   "summary": "Adds numbers with sums up to 10"
+  },
+  {
+   "key": "math.addition.count-on",
+   "summary": "Counts on from the bigger number"
+  },
+  {
+   "key": "math.addition.make-10",
+   "summary": "Knows pairs that make 10"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "4 + 3 = ?",
+    "choices": [
+     "6",
+     "7",
+     "8"
+    ],
+    "answer": 1,
+    "explain": "Start at 4, count up 3: 5, 6, 7.",
+    "conceptKey": "math.addition.count-on"
+   },
+   {
+    "type": "mcq",
+    "prompt": "6 + 2 = ?",
+    "choices": [
+     "8",
+     "9",
+     "7"
+    ],
+    "answer": 0,
+    "explain": "Start at 6, count up 2: 7, 8.",
+    "conceptKey": "math.addition.within-10"
+   },
+   {
+    "type": "mcq",
+    "prompt": "5 + 5 = ?",
+    "choices": [
+     "9",
+     "11",
+     "10"
+    ],
+    "answer": 2,
+    "explain": "5 + 5 = 10. Five fingers on each hand!",
+    "conceptKey": "math.addition.make-10"
+   },
+   {
+    "type": "mcq",
+    "prompt": "3 + 6 = ?",
+    "choices": [
+     "9",
+     "8",
+     "10"
+    ],
+    "answer": 0,
+    "explain": "Start at the bigger number, 6. Count up 3: 7, 8, 9.",
+    "conceptKey": "math.addition.count-on"
+   },
+   {
+    "type": "mcq",
+    "prompt": "7 + ? = 10",
+    "choices": [
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1,
+    "explain": "7 and 3 make 10!",
+    "conceptKey": "math.addition.make-10"
+   }
+  ]
+ }
+}

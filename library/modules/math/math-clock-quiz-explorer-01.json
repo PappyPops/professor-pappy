@@ -1,0 +1,72 @@
+{
+ "schemaVersion": 1,
+ "id": "math-clock-quiz-explorer-01",
+ "format": "quiz",
+ "title": "What Time Is It?",
+ "subject": "math",
+ "topic": "time-to-the-hour",
+ "band": "explorer",
+ "emoji": "🕒",
+ "pappySays": "The short hand points to the hour. When the long hand points straight up, it's o'clock!",
+ "concepts": [
+  {
+   "key": "math.time.hour-hand",
+   "summary": "The short hand shows the hour"
+  },
+  {
+   "key": "math.time.oclock",
+   "summary": "Reads time to the hour on a clock"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "What time is it?",
+    "choices": [
+     "3 o'clock",
+     "9 o'clock",
+     "12 o'clock"
+    ],
+    "answer": 0,
+    "explain": "The short hand points to 3. It's 3 o'clock.",
+    "conceptKey": "math.time.oclock",
+    "picture": "🕒"
+   },
+   {
+    "type": "mcq",
+    "prompt": "What time is it?",
+    "choices": [
+     "6 o'clock",
+     "9 o'clock",
+     "1 o'clock"
+    ],
+    "answer": 1,
+    "explain": "The short hand points to 9. It's 9 o'clock.",
+    "conceptKey": "math.time.oclock",
+    "picture": "🕘"
+   },
+   {
+    "type": "mcq",
+    "prompt": "What time is it?",
+    "choices": [
+     "12 o'clock",
+     "2 o'clock",
+     "6 o'clock"
+    ],
+    "answer": 0,
+    "explain": "Both hands point straight up. It's 12 o'clock!",
+    "conceptKey": "math.time.oclock",
+    "picture": "🕛"
+   },
+   {
+    "type": "truefalse",
+    "prompt": "The short hand tells the hour.",
+    "answer": true,
+    "explain": "Yes! The short hand shows the hour.",
+    "conceptKey": "math.time.hour-hand",
+    "picture": "⏰"
+   }
+  ]
+ }
+}

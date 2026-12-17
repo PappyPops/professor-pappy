@@ -1,0 +1,89 @@
+{
+ "schemaVersion": 1,
+ "id": "science-matter-game-explorer-01",
+ "format": "game",
+ "title": "Solid, Liquid or Gas?",
+ "subject": "science",
+ "topic": "states-of-matter",
+ "band": "explorer",
+ "emoji": "🧊",
+ "pappySays": "Everything is a solid, a liquid or a gas. Solids keep their shape. Liquids pour. Gases float all around!",
+ "concepts": [
+  {
+   "key": "science.matter.solid",
+   "summary": "Solids keep their shape (ice, rock, block)"
+  },
+  {
+   "key": "science.matter.liquid",
+   "summary": "Liquids pour and take the shape of their cup (milk, juice)"
+  },
+  {
+   "key": "science.matter.gas",
+   "summary": "Gases spread out to fill space (steam, air in a balloon)"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "sort",
+   "prompt": "Solid, liquid or gas?",
+   "buckets": [
+    {
+     "label": "Solid",
+     "emoji": "🧱"
+    },
+    {
+     "label": "Liquid",
+     "emoji": "💧"
+    },
+    {
+     "label": "Gas",
+     "emoji": "💨"
+    }
+   ],
+   "items": [
+    {
+     "label": "Ice cube",
+     "emoji": "🧊",
+     "bucket": 0,
+     "conceptKey": "science.matter.solid"
+    },
+    {
+     "label": "Milk",
+     "emoji": "🥛",
+     "bucket": 1,
+     "conceptKey": "science.matter.liquid"
+    },
+    {
+     "label": "Air in a balloon",
+     "emoji": "🎈",
+     "bucket": 2,
+     "conceptKey": "science.matter.gas"
+    },
+    {
+     "label": "Rock",
+     "emoji": "🪨",
+     "bucket": 0,
+     "conceptKey": "science.matter.solid"
+    },
+    {
+     "label": "Juice",
+     "emoji": "🧃",
+     "bucket": 1,
+     "conceptKey": "science.matter.liquid"
+    },
+    {
+     "label": "Steam",
+     "emoji": "♨️",
+     "bucket": 2,
+     "conceptKey": "science.matter.gas"
+    },
+    {
+     "label": "Teddy bear",
+     "emoji": "🧸",
+     "bucket": 0,
+     "conceptKey": "science.matter.solid"
+    }
+   ]
+  }
+ }
+}

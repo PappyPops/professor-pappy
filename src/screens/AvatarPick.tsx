@@ -1,21 +1,22 @@
 import { useEffect } from "react";
 import { PappySays, go } from "../components/ui";
 import { api } from "../lib/api";
-import { speak } from "../lib/speech";
+import { say } from "../lib/speech";
+import { P, named } from "../lib/lines.js";
 import type { Learner } from "../App";
 
 export const BUDDIES = ["🦊", "🐰", "🐻", "🦄", "🐶", "🐱", "🐢", "🦋", "🐧", "🦁", "🐬", "🦉"];
 
 /** First visit: the child picks an animal buddy that stands for her in the app. */
 export default function AvatarPick({ child, onDone }: { child: Learner; onDone: () => void }) {
-  const line = `Hi ${child.name}! I'm Professor Pappy. Pick an animal buddy to learn with you!`;
+  const line = named.avatarHello(child.name);
   useEffect(() => {
-    const t = setTimeout(() => speak(line), 400);
+    const t = setTimeout(() => say(line), 400);
     return () => clearTimeout(t);
   }, [line]);
 
   const choose = async (a: string) => {
-    speak(`Great choice!`);
+    say(P.greatChoice);
     await api.setAvatar(a).catch(() => {});
     go("/");
     onDone();

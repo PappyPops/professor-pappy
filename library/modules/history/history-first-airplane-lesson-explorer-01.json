@@ -1,0 +1,119 @@
+{
+ "schemaVersion": 1,
+ "id": "history-first-airplane-lesson-explorer-01",
+ "format": "lesson",
+ "title": "The First Airplane",
+ "subject": "history",
+ "topic": "wright-brothers",
+ "band": "explorer",
+ "emoji": "🛩️",
+ "pappySays": "Long ago, nobody had ever flown in an airplane. Two brothers changed that!",
+ "concepts": [
+  {
+   "key": "history.flight.wright-brothers",
+   "summary": "Orville and Wilbur Wright made the first airplane flight"
+  },
+  {
+   "key": "history.flight.1903",
+   "summary": "The first airplane flight was on December 17, 1903"
+  },
+  {
+   "key": "history.flight.kitty-hawk",
+   "summary": "It happened at Kitty Hawk, North Carolina"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Two brothers",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Orville and Wilbur Wright fixed bicycles. They dreamed of flying!"
+     },
+     {
+      "kind": "picture",
+      "emoji": "🚲"
+     }
+    ]
+   },
+   {
+    "heading": "Trying and trying",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "They built kites and gliders. Many tries did not work. They kept going!"
+     }
+    ]
+   },
+   {
+    "heading": "They flew!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🛩️"
+     },
+     {
+      "kind": "text",
+      "text": "On December 17, 1903, at Kitty Hawk, North Carolina, Orville flew their airplane."
+     },
+     {
+      "kind": "funFact",
+      "text": "The first flight lasted just 12 seconds!"
+     }
+    ]
+   },
+   {
+    "heading": "Today",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "✈️"
+     },
+     {
+      "kind": "text",
+      "text": "Now big jets fly people all over the world every day."
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Who made the first airplane flight?",
+       "choices": [
+        "The Wright brothers",
+        "A pilot named Sam",
+        "Two birds"
+       ],
+       "answer": 0,
+       "explain": "Orville and Wilbur Wright!",
+       "conceptKey": "history.flight.wright-brothers"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "How long was the very first flight?",
+       "choices": [
+        "12 seconds",
+        "1 hour",
+        "1 day"
+       ],
+       "answer": 0,
+       "explain": "Just 12 seconds. Short, but it changed the world!",
+       "conceptKey": "history.flight.1903"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

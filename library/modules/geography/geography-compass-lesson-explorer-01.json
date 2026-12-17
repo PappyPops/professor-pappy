@@ -1,0 +1,106 @@
+{
+ "schemaVersion": 1,
+ "id": "geography-compass-lesson-explorer-01",
+ "format": "lesson",
+ "title": "North, South, East, West",
+ "subject": "geography",
+ "topic": "compass-directions",
+ "band": "explorer",
+ "emoji": "🧭",
+ "pappySays": "A compass helps you find your way. Let's learn the four directions!",
+ "concepts": [
+  {
+   "key": "geography.directions.four",
+   "summary": "Knows north, south, east and west"
+  },
+  {
+   "key": "geography.directions.sun-east-west",
+   "summary": "The sun rises in the east and sets in the west"
+  },
+  {
+   "key": "geography.directions.map-north-up",
+   "summary": "On most maps, north is at the top"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "The four directions",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🧭"
+     },
+     {
+      "kind": "text",
+      "text": "North, East, South, West. Remember them with: Never Eat Soggy Waffles!"
+     }
+    ]
+   },
+   {
+    "heading": "Maps",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🗺️"
+     },
+     {
+      "kind": "text",
+      "text": "On most maps, north is at the top. South is at the bottom."
+     }
+    ]
+   },
+   {
+    "heading": "The sun shows the way",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌅"
+     },
+     {
+      "kind": "text",
+      "text": "The sun comes up in the east. It goes down in the west."
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Where does the sun come up?",
+       "choices": [
+        "North",
+        "East",
+        "West"
+       ],
+       "answer": 1,
+       "explain": "The sun rises in the east!",
+       "conceptKey": "geography.directions.sun-east-west"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "On a map, which direction is usually at the top?",
+       "choices": [
+        "North",
+        "South",
+        "West"
+       ],
+       "answer": 0,
+       "explain": "North is at the top of most maps.",
+       "conceptKey": "geography.directions.map-north-up"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

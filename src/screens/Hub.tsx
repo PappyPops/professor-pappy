@@ -1,7 +1,8 @@
 import { useEffect, useMemo } from "react";
 import { Loading, PappySays, TopBar, go } from "../components/ui";
 import { orderForChild, useLearning } from "../lib/curriculum";
-import { speak } from "../lib/speech";
+import { say } from "../lib/speech";
+import { named } from "../lib/lines.js";
 import { SUBJECTS, type ModuleSummary } from "../lib/types";
 import type { Learner } from "../App";
 
@@ -23,17 +24,17 @@ export default function Hub({ child }: { child: Learner }) {
   }, [asks, modules, doneIds]);
 
   const greeting = answers.length
-    ? `Hi ${child.name}! I answered your question! Tap the gold card to see it.`
+    ? named.greetAnswered(child.name)
     : upNext
-      ? `Hi ${child.name}! Ready for an adventure? Tap the big card to start!`
-      : `Hi ${child.name}! You finished everything! Ask me a question for something new.`;
+      ? named.greetUpNext(child.name)
+      : named.greetAllDone(child.name);
 
   useEffect(() => {
-    if (!loading && little) {
-      const t = setTimeout(() => speak(greeting), 500);
+    if (!loading) {
+      const t = setTimeout(() => say(greeting), 500);
       return () => clearTimeout(t);
     }
-  }, [loading, little, greeting]);
+  }, [loading, greeting]);
 
   if (loading) return <Loading />;
 
@@ -96,7 +97,7 @@ export default function Hub({ child }: { child: Learner }) {
               key={s.id}
               type="button"
               onClick={() => {
-                speak(s.label);
+                say(s.label);
                 go(`/subject/${s.id}`);
               }}
               style={{ backgroundColor: s.color }}
@@ -145,7 +146,7 @@ export function ModuleCard({
     <button
       type="button"
       onClick={() => {
-        speak(m.title);
+        say(m.title);
         go(`/play/${m.id}`);
       }}
       className={

@@ -74,6 +74,19 @@ export const SEED: string[] = [
      VALUES ('kid_selah', 'fam_harmon', 'Selah', '2023-09-20', 0)`,
 ];
 
+/** Columns added after launch: added once, ignored if already there. */
+const NEW_COLUMNS = [`ALTER TABLE child ADD COLUMN read_aloud INTEGER`];
+
+async function addColumns(db: D1Database) {
+  for (const sql of NEW_COLUMNS) {
+    try {
+      await db.prepare(sql).run();
+    } catch (e) {
+      if (!/duplicate column/i.test(String(e))) throw e;
+    }
+  }
+}
+
 let ready: Promise<void> | null = null;
 
 /** Runs the schema and seed once per Worker instance. */
@@ -81,7 +94,7 @@ export function ensureDb(db: D1Database): Promise<void> {
   if (!ready) {
     ready = db
       .batch([...SCHEMA, ...SEED].map((s) => db.prepare(s)))
-      .then(() => undefined)
+      .then(() => addColumns(db))
       .catch((err) => {
         ready = null; // try again on the next request
         throw err;

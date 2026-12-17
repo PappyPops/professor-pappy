@@ -2,8 +2,11 @@ import type { Band } from "./bands";
 
 export type SubjectId = "math" | "science" | "reading" | "history" | "geography" | "art" | "life";
 
-/** A picture choice: big emoji plus a short label (read aloud). Plain strings work too. */
-export type Choice = string | { emoji: string; label: string };
+/**
+ * A picture choice: big emoji plus a short label (read aloud). Plain strings work too.
+ * hideLabel shows only the picture (for reading games where the word is the test).
+ */
+export type Choice = string | { emoji: string; label: string; hideLabel?: boolean };
 
 export type Question =
   | {
@@ -75,6 +78,7 @@ export type ChildProfile = {
   avatar: string | null;
   bandOverride: Band | null;
   stretch: boolean;
+  readAloud: boolean | null; // null = automatic by age
 };
 
 export type DoneRow = { moduleId: string; finishedAt: string; score: number | null; max: number | null };
@@ -90,4 +94,5 @@ export const SUBJECTS: { id: SubjectId; label: string; emoji: string; color: str
 ];
 
 export const choiceLabel = (c: Choice) => (typeof c === "string" ? c : c.label);
+export const labelShown = (c: Choice) => typeof c === "string" || !c.hideLabel;
 export const choiceEmoji = (c: Choice) => (typeof c === "string" ? null : c.emoji);

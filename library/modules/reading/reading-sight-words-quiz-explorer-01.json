@@ -1,0 +1,97 @@
+{
+ "schemaVersion": 1,
+ "id": "reading-sight-words-quiz-explorer-01",
+ "format": "quiz",
+ "title": "Word Detective: Sight Words",
+ "subject": "reading",
+ "topic": "sight-words",
+ "band": "explorer",
+ "emoji": "🔍",
+ "pappySays": "Some words show up everywhere. Good readers know them by sight! Can you find the word?",
+ "concepts": [
+  {
+   "key": "reading.sight-words.the",
+   "summary": "Reads the sight word 'the'"
+  },
+  {
+   "key": "reading.sight-words.said",
+   "summary": "Reads the sight word 'said'"
+  },
+  {
+   "key": "reading.sight-words.look",
+   "summary": "Reads the sight word 'look'"
+  },
+  {
+   "key": "reading.sight-words.where",
+   "summary": "Reads the sight word 'where'"
+  },
+  {
+   "key": "reading.sight-words.come",
+   "summary": "Reads the sight word 'come'"
+  }
+ ],
+ "body": {
+  "questions": [
+   {
+    "type": "mcq",
+    "prompt": "Find the word: the",
+    "choices": [
+     "then",
+     "the",
+     "they"
+    ],
+    "answer": 1,
+    "explain": "T-H-E spells the.",
+    "conceptKey": "reading.sight-words.the"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Find the word: said",
+    "choices": [
+     "sad",
+     "sand",
+     "said"
+    ],
+    "answer": 2,
+    "explain": "S-A-I-D spells said. It's a tricky one!",
+    "conceptKey": "reading.sight-words.said"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Find the word: look",
+    "choices": [
+     "look",
+     "lock",
+     "like"
+    ],
+    "answer": 0,
+    "explain": "L-O-O-K spells look. Two O's, like two eyes!",
+    "conceptKey": "reading.sight-words.look"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Find the word: where",
+    "choices": [
+     "were",
+     "where",
+     "here"
+    ],
+    "answer": 1,
+    "explain": "W-H-E-R-E spells where.",
+    "conceptKey": "reading.sight-words.where"
+   },
+   {
+    "type": "mcq",
+    "prompt": "Find the word: come",
+    "choices": [
+     "come",
+     "came",
+     "cone"
+    ],
+    "answer": 0,
+    "explain": "C-O-M-E spells come.",
+    "conceptKey": "reading.sight-words.come"
+   }
+  ]
+ }
+}

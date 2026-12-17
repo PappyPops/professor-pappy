@@ -54,6 +54,8 @@ export const api = {
   pappyLogout: () => call("/api/pappy/logout", { json: {} }),
   pappyOverview: () => call<{ children: PappyChild[] }>("/api/pappy/overview"),
   pappyUseDevice: (childId: string) => call("/api/pappy/device", { json: { childId } }),
+  pappyChild: (id: string, s: { bandOverride: string | null; stretch: boolean; readAloud: boolean | null }) =>
+    call("/api/pappy/child", { json: { id, ...s } }),
   pappyRequest: (id: string, status: string, moduleId?: string) =>
     call("/api/pappy/request", { json: { id, status, moduleId } }),
 };

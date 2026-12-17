@@ -1,0 +1,43 @@
+import type { Module, Slide } from "./types";
+
+export const NAMES: string[];
+export const CHEERS: string[];
+export const P: {
+  greatChoice: string;
+  tryAgain: string;
+  goodTry: string;
+  matchDefault: string;
+  tapLeftFirst: string;
+  oopsAnother: string;
+  matchedAll: string;
+  sortTryAnother: string;
+  allSorted: string;
+  funFact: string;
+  tryThis: string;
+  whatToLearn: string;
+  howTeach: string;
+  didntHear: string;
+  alreadyAsked: string;
+  notFound: string;
+};
+export const THANKS: string;
+export const named: {
+  avatarHello: (n: string) => string;
+  greetAnswered: (n: string) => string;
+  greetUpNext: (n: string) => string;
+  greetAllDone: (n: string) => string;
+  askPick: (n: string) => string;
+  askPickNoMic: (n: string) => string;
+  finishPerfect: (n: string) => string;
+  finishStar: (n: string) => string;
+};
+export const PICTURE_TOPICS: { emoji: string; label: string }[];
+export function topicQuestion(label: string): string;
+export const SUBJECT_LABELS: string[];
+export const FORMAT_LABELS: string[];
+export function slideParts(slide: Slide): string[];
+export function moduleLines(m: Module): string[];
+export function appLines(): string[];
+export function cleanForSpeech(text: string): string;
+export function voiceKey(text: string): string;
+export function pronounce(text: string): string;

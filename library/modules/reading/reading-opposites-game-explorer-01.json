@@ -1,0 +1,66 @@
+{
+ "schemaVersion": 1,
+ "id": "reading-opposites-game-explorer-01",
+ "format": "game",
+ "title": "Opposites",
+ "subject": "reading",
+ "topic": "opposites",
+ "band": "explorer",
+ "emoji": "↕️",
+ "pappySays": "Opposites are words that mean very different things. Hot and cold are opposites! Can you match the rest?",
+ "concepts": [
+  {
+   "key": "reading.opposites.hot-cold",
+   "summary": "Hot is the opposite of cold"
+  },
+  {
+   "key": "reading.opposites.up-down",
+   "summary": "Up is the opposite of down"
+  },
+  {
+   "key": "reading.opposites.big-little",
+   "summary": "Big is the opposite of little"
+  },
+  {
+   "key": "reading.opposites.happy-sad",
+   "summary": "Happy is the opposite of sad"
+  },
+  {
+   "key": "reading.opposites.day-night",
+   "summary": "Day is the opposite of night"
+  }
+ ],
+ "body": {
+  "game": {
+   "type": "match",
+   "prompt": "Read a word, then tap its opposite!",
+   "pairs": [
+    {
+     "left": "hot",
+     "right": "cold",
+     "conceptKey": "reading.opposites.hot-cold"
+    },
+    {
+     "left": "up",
+     "right": "down",
+     "conceptKey": "reading.opposites.up-down"
+    },
+    {
+     "left": "big",
+     "right": "little",
+     "conceptKey": "reading.opposites.big-little"
+    },
+    {
+     "left": "happy",
+     "right": "sad",
+     "conceptKey": "reading.opposites.happy-sad"
+    },
+    {
+     "left": "day",
+     "right": "night",
+     "conceptKey": "reading.opposites.day-night"
+    }
+   ]
+  }
+ }
+}

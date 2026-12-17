@@ -1,0 +1,141 @@
+{
+ "schemaVersion": 1,
+ "id": "art-color-mixing-lesson-explorer-01",
+ "format": "lesson",
+ "title": "Mixing Colors",
+ "subject": "art",
+ "topic": "color-mixing",
+ "band": "explorer",
+ "emoji": "🎨",
+ "pappySays": "Red, yellow and blue are primary colors. Mix them and you make brand-new colors!",
+ "concepts": [
+  {
+   "key": "art.colors.primary",
+   "summary": "Red, yellow and blue are the primary colors"
+  },
+  {
+   "key": "art.colors.orange",
+   "summary": "Red and yellow make orange"
+  },
+  {
+   "key": "art.colors.green-mix",
+   "summary": "Blue and yellow make green"
+  },
+  {
+   "key": "art.colors.purple",
+   "summary": "Red and blue make purple"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Primary colors",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "Red, yellow and blue. You can't make them by mixing. They are the start!"
+     },
+     {
+      "kind": "count",
+      "emoji": "🎨",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "heading": "Red + Yellow",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🔴➕🟡🟰🟠"
+     },
+     {
+      "kind": "text",
+      "text": "Red and yellow make orange!"
+     }
+    ]
+   },
+   {
+    "heading": "Blue + Yellow",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🔵➕🟡🟰🟢"
+     },
+     {
+      "kind": "text",
+      "text": "Blue and yellow make green!"
+     }
+    ]
+   },
+   {
+    "heading": "Red + Blue",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🔴➕🔵🟰🟣"
+     },
+     {
+      "kind": "text",
+      "text": "Red and blue make purple!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Blue + yellow = ?",
+       "choices": [
+        {
+         "emoji": "🟢",
+         "label": "Green"
+        },
+        {
+         "emoji": "🟠",
+         "label": "Orange"
+        },
+        {
+         "emoji": "🟣",
+         "label": "Purple"
+        }
+       ],
+       "answer": 0,
+       "explain": "Blue and yellow make green!",
+       "conceptKey": "art.colors.green-mix"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which two make purple?",
+       "choices": [
+        "Red and blue",
+        "Yellow and red",
+        "Blue and yellow"
+       ],
+       "answer": 0,
+       "explain": "Red and blue make purple!",
+       "conceptKey": "art.colors.purple"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Get red and yellow paint. Mix a little of each. What color did you make?"
+     }
+    ]
+   }
+  ]
+ }
+}

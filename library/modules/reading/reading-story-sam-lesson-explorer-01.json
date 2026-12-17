@@ -1,0 +1,134 @@
+{
+ "schemaVersion": 1,
+ "id": "reading-story-sam-lesson-explorer-01",
+ "format": "lesson",
+ "title": "Story Time: Sam and the Red Hat",
+ "subject": "reading",
+ "topic": "story-comprehension",
+ "band": "explorer",
+ "emoji": "🐱",
+ "pappySays": "Let's read a little story together. You read, and I'll ask you some questions!",
+ "concepts": [
+  {
+   "key": "reading.comprehension.who",
+   "summary": "Answers who a story is about"
+  },
+  {
+   "key": "reading.comprehension.what-happened",
+   "summary": "Recalls what happened in a story"
+  },
+  {
+   "key": "reading.comprehension.feelings",
+   "summary": "Tells how a character felt and why"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Sam the Cat",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🐱"
+     },
+     {
+      "kind": "text",
+      "text": "Sam is a cat. Sam has a red hat. Sam likes his hat a lot."
+     }
+    ]
+   },
+   {
+    "heading": "Oh no!",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🌬️"
+     },
+     {
+      "kind": "text",
+      "text": "The wind is big. The wind gets the hat! The hat is up, up, up in a tree. Sam is sad."
+     }
+    ]
+   },
+   {
+    "heading": "A friend helps",
+    "blocks": [
+     {
+      "kind": "picture",
+      "emoji": "🐦"
+     },
+     {
+      "kind": "text",
+      "text": "A bird sees the hat. The bird gets the hat. The bird drops it by Sam. Sam is glad!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Who is the story about?",
+       "choices": [
+        {
+         "emoji": "🐶",
+         "label": "A dog"
+        },
+        {
+         "emoji": "🐱",
+         "label": "A cat"
+        },
+        {
+         "emoji": "🐟",
+         "label": "A fish"
+        }
+       ],
+       "answer": 1,
+       "explain": "The story is about Sam the cat.",
+       "conceptKey": "reading.comprehension.who"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Where did the hat go?",
+       "choices": [
+        "In a tree",
+        "In a pond",
+        "Under the bed"
+       ],
+       "answer": 0,
+       "explain": "The wind blew the hat up in a tree.",
+       "conceptKey": "reading.comprehension.what-happened"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Why was Sam glad at the end?",
+       "choices": [
+        "He got a fish",
+        "The bird got his hat back",
+        "It was his birthday"
+       ],
+       "answer": 1,
+       "explain": "The bird helped Sam get his hat back. Friends help!",
+       "conceptKey": "reading.comprehension.feelings"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

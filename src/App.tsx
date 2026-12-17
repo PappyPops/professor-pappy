@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { api, ApiError } from "./lib/api";
 import { bandFor, type Band } from "./lib/bands";
+import { setAutoSpeak } from "./lib/speech";
 import type { ChildProfile } from "./lib/types";
 import { Loading } from "./components/ui";
 import Setup from "./screens/Setup";
@@ -25,6 +26,9 @@ function useRoute(): string[] {
 
 export type Learner = ChildProfile & { band: Band };
 
+/** Read-aloud: Pappy's setting if he chose one, otherwise on for the youngest two levels. */
+export const readsAloud = (c: Learner) => c.readAloud ?? (c.band === "seedling" || c.band === "sprout");
+
 export default function App() {
   const route = useRoute();
   const [child, setChild] = useState<Learner | null | undefined>(undefined);
@@ -41,6 +45,7 @@ export default function App() {
   // Age band drives sizes and colors through CSS variables.
   useEffect(() => {
     document.documentElement.dataset.band = route[0] === "pappy" ? "adventurer" : (child?.band ?? "sprout");
+    setAutoSpeak(child ? readsAloud(child) : true);
   }, [child, route]);
 
   // Pappy's Dashboard works on any device, set up or not.

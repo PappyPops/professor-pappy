@@ -1,0 +1,129 @@
+{
+ "schemaVersion": 1,
+ "id": "math-coins-lesson-explorer-01",
+ "format": "lesson",
+ "title": "Pennies, Nickels, Dimes and Quarters",
+ "subject": "math",
+ "topic": "coins",
+ "band": "explorer",
+ "emoji": "🪙",
+ "pappySays": "Let's learn about money! Each coin is worth a different number of cents.",
+ "concepts": [
+  {
+   "key": "math.money.penny",
+   "summary": "A penny is 1 cent"
+  },
+  {
+   "key": "math.money.nickel",
+   "summary": "A nickel is 5 cents"
+  },
+  {
+   "key": "math.money.dime",
+   "summary": "A dime is 10 cents"
+  },
+  {
+   "key": "math.money.quarter",
+   "summary": "A quarter is 25 cents"
+  }
+ ],
+ "body": {
+  "slides": [
+   {
+    "heading": "Penny = 1¢",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "A penny is brown. It is worth 1 cent."
+     }
+    ]
+   },
+   {
+    "heading": "Nickel = 5¢",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "A nickel is silver and fat. It is worth 5 cents. That's 5 pennies!"
+     },
+     {
+      "kind": "count",
+      "emoji": "🟤",
+      "n": 5,
+      "caption": "5 pennies = 1 nickel"
+     }
+    ]
+   },
+   {
+    "heading": "Dime = 10¢",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "A dime is the smallest coin. But it is worth 10 cents!"
+     },
+     {
+      "kind": "funFact",
+      "text": "A dime is smaller than a penny, but worth ten times more."
+     }
+    ]
+   },
+   {
+    "heading": "Quarter = 25¢",
+    "blocks": [
+     {
+      "kind": "text",
+      "text": "A quarter is the biggest of the four. It is worth 25 cents."
+     },
+     {
+      "kind": "text",
+      "text": "4 quarters make 1 dollar!"
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "Which coin is worth 10 cents?",
+       "choices": [
+        "Penny",
+        "Dime",
+        "Nickel"
+       ],
+       "answer": 1,
+       "explain": "A dime is worth 10 cents.",
+       "conceptKey": "math.money.dime"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "checkIn",
+      "question": {
+       "type": "mcq",
+       "prompt": "How many cents is a nickel?",
+       "choices": [
+        "1",
+        "5",
+        "25"
+       ],
+       "answer": 1,
+       "explain": "A nickel is 5 cents.",
+       "conceptKey": "math.money.nickel"
+      }
+     }
+    ]
+   },
+   {
+    "blocks": [
+     {
+      "kind": "tryThis",
+      "text": "Ask a grown-up for some coins. Can you sort them into pennies, nickels, dimes and quarters?"
+     }
+    ]
+   }
+  ]
+ }
+}
